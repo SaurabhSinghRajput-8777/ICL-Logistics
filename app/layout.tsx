@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ICL Logistics | Global Supply Chain Solutions",
-  description: "ICL Logistics delivers seamless freight forwarding and integrated supply chain solutions across air, ocean, road, and rail worldwide.",
+  title: "IC Logistics | Global Supply Chain Solutions",
+  description: "IC Logistics delivers seamless freight forwarding and integrated supply chain solutions across air, ocean, road, and rail worldwide.",
 };
 
 export default function RootLayout({

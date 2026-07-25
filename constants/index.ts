@@ -1,5 +1,5 @@
 export const SITE_CONFIG = {
-  name: "ICL Logistics",
+  name: "IC Logistics",
   description: "Moving Businesses Forward, One Shipment at a Time.",
   contact: {
     phone: "+91 124 2468053",

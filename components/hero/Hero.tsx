@@ -2,6 +2,7 @@
 
 import * as React from "react"
 import Image from "next/image"
+import Link from "next/link"
 import { motion } from "framer-motion"
 
 export function Hero() {
@@ -70,12 +71,12 @@ export function Hero() {
             transition={{ duration: 1, delay: 1 }}
             className="flex flex-wrap items-center gap-10 mt-6 md:mt-8 text-xs md:text-sm tracking-[0.2em] uppercase font-bold"
           >
-            <button className="pb-2 border-b-2 border-white hover:opacity-70 transition-opacity">
+            <Link href="/contact" className="pb-2 border-b-2 border-white hover:opacity-70 transition-opacity inline-block">
               Get Quote
-            </button>
-            <button className="pb-2 border-b-2 border-transparent hover:border-white transition-all text-white/70 hover:text-white">
+            </Link>
+            <Link href="/services" className="pb-2 border-b-2 border-transparent hover:border-white transition-all text-white/70 hover:text-white inline-block">
               Explore Services
-            </button>
+            </Link>
           </motion.div>
 
         </div>
