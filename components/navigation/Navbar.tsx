@@ -3,7 +3,7 @@
 import * as React from "react"
 import Link from "next/link"
 import Image from "next/image"
-import { motion, AnimatePresence } from "framer-motion"
+import { motion, AnimatePresence, Variants } from "framer-motion"
 import { usePathname } from "next/navigation"
 
 const navLinks = [
@@ -38,6 +38,17 @@ export function Navbar() {
   
   // Track desktop dropdown state
   const [hoveredNav, setHoveredNav] = React.useState<string | null>(null)
+
+  const [isScrolled, setIsScrolled] = React.useState(false)
+
+  // Track scroll position for dynamic background
+  React.useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 20)
+    }
+    window.addEventListener("scroll", handleScroll)
+    return () => window.removeEventListener("scroll", handleScroll)
+  }, [])
 
   React.useEffect(() => {
     if (typeof window !== "undefined") {
@@ -78,7 +89,7 @@ export function Navbar() {
     return activeItem.startsWith(href);
   };
 
-  const menuContainerVariants = {
+  const menuContainerVariants: Variants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
@@ -96,15 +107,22 @@ export function Navbar() {
     }
   }
 
-  const menuItemVariants = {
+  const menuItemVariants: Variants = {
     hidden: { opacity: 0, y: 20 },
     visible: { opacity: 1, y: 0, transition: { duration: 0.4, ease: "easeOut" } },
     exit: { opacity: 0, y: -20, transition: { duration: 0.3 } }
   }
 
+  const isHome = pathname === '/'
+  const showBackground = !isHome || isScrolled
+
   return (
     <>
-      <header className="fixed top-0 inset-x-0 z-50 flex items-center justify-between text-white bg-black/60 backdrop-blur-xl border-b border-white/10 h-20 px-8">
+      <header className={`fixed top-0 inset-x-0 z-50 flex items-center justify-between text-white transition-all duration-500 px-8 h-16 md:h-20 ${
+        showBackground 
+          ? 'bg-black/60 backdrop-blur-xl border-b border-white/10' 
+          : 'bg-transparent border-transparent'
+      }`}>
         {/* LEFT: Logo */}
         <Link href="/" onClick={() => handleLinkClick("/")} className="flex items-center w-1/3 md:w-1/4 relative z-50">
           <Image 
@@ -112,7 +130,7 @@ export function Navbar() {
             alt="IC Logistics" 
             width={300} 
             height={100} 
-            className="h-12 md:h-16 w-auto object-contain" 
+            className={`h-16 md:h-20 w-auto object-contain transition-all duration-500 ${!showBackground ? 'brightness-0 invert' : ''}`}
           />
         </Link>
 
