@@ -94,7 +94,7 @@ export default function ServicesPage() {
           alt="Our Services"
           fill
           className="object-cover opacity-40"
-          unoptimized
+          priority
         />
         <div className="relative z-10 text-center px-6 max-w-4xl mx-auto pt-14 md:pt-24">
           <motion.h1 
@@ -132,8 +132,8 @@ export default function ServicesPage() {
                   src={service.image}
                   alt={service.title}
                   fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   className="object-cover transition-transform duration-1000 group-hover:scale-110 opacity-60 group-hover:opacity-30"
-                  unoptimized
                 />
                 
                 <div className="absolute inset-0 flex flex-col justify-end p-8">

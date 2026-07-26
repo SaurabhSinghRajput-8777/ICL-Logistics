@@ -94,7 +94,7 @@ export function Philosophy() {
             className="relative w-full h-[50vh] md:h-[60vh] lg:h-full min-h-[350px] md:min-h-[500px]"
           >
             <Image
-              src="/Assets/Home Page/Philosophy.jpg?v=2"
+              src="/Assets/Home Page/Philosophy.jpg"
               alt="IC Logistics Operations"
               fill
               className="object-cover object-center grayscale-[30%]"

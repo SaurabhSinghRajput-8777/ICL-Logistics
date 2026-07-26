@@ -44,7 +44,7 @@ export default function AboutPage() {
             alt="Global Logistics Hero"
             fill
             className="object-cover object-center grayscale-[40%]"
-            unoptimized
+            priority
           />
           <div className="absolute inset-0 bg-[#0A192F]/60"></div>
         </motion.div>
@@ -207,7 +207,6 @@ export default function AboutPage() {
               alt="Global Operations"
               fill
               className="object-cover grayscale-[20%]"
-              unoptimized
             />
             {/* Floating accent block */}
             <motion.div 

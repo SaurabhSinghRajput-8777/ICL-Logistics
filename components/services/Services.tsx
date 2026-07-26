@@ -16,7 +16,7 @@ const SERVICES = [
     title: "OCEAN FREIGHT",
     slug: "ocean-freight",
     description: "Cost-effective, high-volume marine shipping solutions connecting major global ports.",
-    image: "/Assets/Home Page/Ocean Freight.jpg?v=2",
+    image: "/Assets/Home Page/Ocean Freight.jpg",
   },
   {
     title: "WAREHOUSING",

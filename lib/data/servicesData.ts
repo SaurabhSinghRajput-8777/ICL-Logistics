@@ -16,7 +16,7 @@ export const servicesData: Record<string, ServiceData> = {
     title: "Air Freight",
     slug: "air-freight",
     bannerImage: "/Assets/Services/Subsections/Air Freight/banner.png",
-    contentImage: "/Assets/Services/Subsections/Air Freight/s-air.jpg?v=2",
+    contentImage: "/Assets/Services/Subsections/Air Freight/s-air freight.jpg",
     sections: [
       {
         paragraphs: [

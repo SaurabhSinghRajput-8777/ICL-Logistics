@@ -36,7 +36,7 @@ export default function ServiceDetail() {
             alt={service.title}
             fill
             className="object-cover object-center grayscale-[40%] opacity-40"
-            unoptimized
+            priority
           />
           <div className="absolute inset-0 bg-[#0A192F]/60"></div>
         </motion.div>
@@ -84,8 +84,8 @@ export default function ServiceDetail() {
                         src={service.contentImage || service.bannerImage} 
                         alt={`${service.title} detail`} 
                         fill 
+                        sizes="(max-width: 1200px) 100vw, 1200px"
                         className="object-cover hover:scale-105 transition-transform duration-[2s]"
-                        unoptimized
                       />
                     </motion.div>
                   )}
@@ -158,8 +158,8 @@ export default function ServiceDetail() {
                                   src={service.contentImage || service.bannerImage} 
                                   alt={`${service.title} detail`} 
                                   fill 
+                                  sizes="(max-width: 1200px) 100vw, 1200px"
                                   className="object-cover hover:scale-105 transition-transform duration-[2s]"
-                                  unoptimized
                                 />
                               </motion.div>
                             )}

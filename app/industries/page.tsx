@@ -71,7 +71,7 @@ export default function IndustriesPage() {
           alt="Industries We Serve"
           fill
           className="object-cover opacity-40 grayscale-[50%]"
-          unoptimized
+          priority
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#020C1B]/80 via-transparent to-[#020C1B]/80"></div>
         <div className="relative z-10 text-center px-6 max-w-4xl mx-auto pt-14 md:pt-24">
@@ -112,7 +112,6 @@ export default function IndustriesPage() {
                 alt={industry.title}
                 fill
                 className="object-cover transition-transform duration-1000 group-hover:scale-110 opacity-70 group-hover:opacity-40 grayscale-[20%]"
-                unoptimized
               />
               
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent transition-opacity duration-500 group-hover:opacity-80"></div>

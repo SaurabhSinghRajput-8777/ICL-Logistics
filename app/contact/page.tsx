@@ -18,7 +18,7 @@ export default function ContactPage() {
           alt="Contact IC Logistics"
           fill
           className="object-cover opacity-30 grayscale-[50%]"
-          unoptimized
+          priority
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#020C1B]/80 via-transparent to-[#020C1B]/80"></div>
         <div className="relative z-10 text-center px-6 max-w-4xl mx-auto mt-20">
