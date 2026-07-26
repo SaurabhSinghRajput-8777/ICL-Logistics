@@ -4,34 +4,26 @@ import * as React from "react"
 import { Navbar } from "@/components/navigation/Navbar"
 import { Footer } from "@/components/footer/Footer"
 import Image from "next/image"
-import { motion, useScroll, useTransform, animate } from "framer-motion"
+import { motion, useScroll, useTransform, animate, useInView } from "framer-motion"
 
 function Counter({ from = 0, to, duration = 2 }: { from?: number, to: number, duration?: number }) {
   const nodeRef = React.useRef<HTMLSpanElement>(null)
+  const isInView = useInView(nodeRef, { once: true, margin: "-100px" })
   
   React.useEffect(() => {
     const node = nodeRef.current
-    if (!node) return
+    if (!node || !isInView) return
     
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries[0].isIntersecting) {
-          animate(from, to, {
-            duration,
-            onUpdate(value) {
-              node.textContent = Math.round(value).toString()
-            }
-          })
-          observer.disconnect()
-        }
-      },
-      { threshold: 0.5 }
-    )
+    const controls = animate(from, to, {
+      duration,
+      ease: "easeOut",
+      onUpdate(value) {
+        node.textContent = Math.round(value).toString()
+      }
+    })
     
-    observer.observe(node)
-    
-    return () => observer.disconnect()
-  }, [from, to, duration])
+    return () => controls.stop()
+  }, [from, to, duration, isInView])
 
   return <span ref={nodeRef}>{from}</span>
 }

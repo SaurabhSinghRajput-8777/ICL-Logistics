@@ -3,7 +3,7 @@
 import * as React from "react"
 import Image from "next/image"
 import Link from "next/link"
-import { motion, AnimatePresence } from "framer-motion"
+import { motion, AnimatePresence, useInView } from "framer-motion"
 
 const INDUSTRIES = [
   { name: "HEALTHCARE", image: "/Assets/Home Page/Healthcare.jpg" },
@@ -11,6 +11,49 @@ const INDUSTRIES = [
   { name: "RETAIL", image: "/Assets/Home Page/Retail.jpg" },
   { name: "ELECTRONICS", image: "/Assets/Home Page/electronics.jpg" },
 ]
+
+function IndustryRow({ industry, index, activeIndex, setActiveIndex }: { industry: any, index: number, activeIndex: number, setActiveIndex: (i: number) => void }) {
+  const ref = React.useRef(null)
+  // Create a 10% detection band in the exact center of the screen
+  const isInView = useInView(ref, { margin: "-45% 0px -45% 0px" })
+
+  React.useEffect(() => {
+    // Only apply the scroll-jacking highlight on mobile screens
+    if (isInView && window.innerWidth < 768) {
+      setActiveIndex(index)
+    }
+  }, [isInView, index, setActiveIndex])
+
+  return (
+    <motion.div 
+      ref={ref}
+      initial={{ opacity: 0, y: 30 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-50px" }}
+      transition={{ duration: 0.8, delay: index * 0.1, ease: [0.16, 1, 0.3, 1] }}
+      onMouseEnter={() => setActiveIndex(index)}
+      className="relative border-none md:border-b md:border-white/20 py-12 md:py-6 cursor-pointer group overflow-hidden md:overflow-visible flex items-center justify-center md:justify-start"
+    >
+      {/* Mobile Image Background */}
+      <div className="absolute inset-0 z-0 block md:hidden">
+        <Image
+          src={industry.image}
+          alt={industry.name}
+          fill
+          className="object-cover grayscale-[30%]"
+          unoptimized
+        />
+        <div className="absolute inset-0 bg-[#020C1B]/70"></div>
+      </div>
+
+      <h3 className={`relative z-10 text-4xl md:text-[85px] leading-[0.85] font-black tracking-tighter uppercase transform transition-all duration-700 text-center md:text-left w-full px-4 md:px-0 ${
+        activeIndex === index ? 'md:translate-x-8 opacity-100' : 'opacity-40 hover:opacity-70'
+      }`}>
+        {industry.name}
+      </h3>
+    </motion.div>
+  )
+}
 
 export function Industries() {
   const [activeIndex, setActiveIndex] = React.useState<number>(0)
@@ -31,6 +74,7 @@ export function Industries() {
       className="relative w-full bg-[#020C1B] py-16 md:py-32 px-8 md:px-16 overflow-hidden"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
+      onTouchStart={() => setIsHovered(true)}
     >
       
       <p className="text-sm tracking-[0.3em] font-semibold uppercase mb-16 relative z-20 text-white">
@@ -63,33 +107,13 @@ export function Industries() {
       {/* List of Industries */}
       <div className="flex flex-col relative z-20 text-white gap-4 md:gap-0">
         {INDUSTRIES.map((industry, index) => (
-          <motion.div 
-            key={index}
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-50px" }}
-            transition={{ duration: 0.8, delay: index * 0.1, ease: [0.16, 1, 0.3, 1] }}
-            onMouseEnter={() => setActiveIndex(index)}
-            className="relative border-none md:border-b md:border-white/20 py-12 md:py-6 cursor-pointer group overflow-hidden md:overflow-visible flex items-center justify-center md:justify-start"
-          >
-            {/* Mobile Image Background */}
-            <div className="absolute inset-0 z-0 block md:hidden">
-              <Image
-                src={industry.image}
-                alt={industry.name}
-                fill
-                className="object-cover grayscale-[30%]"
-                unoptimized
-              />
-              <div className="absolute inset-0 bg-[#020C1B]/70"></div>
-            </div>
-
-            <h3 className={`relative z-10 text-4xl md:text-[85px] leading-[0.85] font-black tracking-tighter uppercase transform transition-all duration-700 text-center md:text-left w-full px-4 md:px-0 ${
-              activeIndex === index ? 'md:translate-x-8 opacity-100' : 'opacity-40 hover:opacity-70'
-            }`}>
-              {industry.name}
-            </h3>
-          </motion.div>
+          <IndustryRow 
+            key={index} 
+            industry={industry} 
+            index={index} 
+            activeIndex={activeIndex} 
+            setActiveIndex={setActiveIndex} 
+          />
         ))}
       </div>
 

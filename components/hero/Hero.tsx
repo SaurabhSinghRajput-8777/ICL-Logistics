@@ -21,7 +21,7 @@ export function Hero() {
           src="/hero_backgrounds/bg-1.png"
           alt="Hero Background Desktop"
           fill
-          sizes="100vw"
+          sizes="(max-width: 768px) 0vw, 100vw"
           className="hidden md:block object-cover object-center"
           priority
         />
@@ -30,7 +30,7 @@ export function Hero() {
           src="/hero_backgrounds/bg-2.png"
           alt="Hero Background Mobile"
           fill
-          sizes="100vw"
+          sizes="(max-width: 768px) 100vw, 0vw"
           className="block md:hidden object-cover object-top"
           priority
         />
