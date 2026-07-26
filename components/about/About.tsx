@@ -67,7 +67,7 @@ export function About() {
             className="relative w-full h-[60vh] lg:h-full min-h-[500px]"
           >
             <Image
-              src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=2600&auto=format&fit=crop"
+              src="/Assets/Home Page/Welcome section.jpg"
               alt="Logistics Warehouse"
               fill
               className="object-cover object-center grayscale-[30%]"

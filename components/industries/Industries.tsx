@@ -6,10 +6,10 @@ import Link from "next/link"
 import { motion, AnimatePresence } from "framer-motion"
 
 const INDUSTRIES = [
-  { name: "HEALTHCARE", image: "https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=2600&auto=format&fit=crop" },
-  { name: "AUTOMOTIVE & MOBILITY", image: "https://images.unsplash.com/photo-1617788138017-80ad40651399?q=80&w=2600&auto=format&fit=crop" },
-  { name: "RETAIL", image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=2600&auto=format&fit=crop" },
-  { name: "ELECTRONICS", image: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2600&auto=format&fit=crop" },
+  { name: "HEALTHCARE", image: "/Assets/Home Page/Healthcare.jpg" },
+  { name: "AUTOMOTIVE & MOBILITY", image: "/Assets/Home Page/Automotive.jpg" },
+  { name: "RETAIL", image: "/Assets/Home Page/Retail.jpg" },
+  { name: "ELECTRONICS", image: "/Assets/Home Page/electronics.jpg" },
 ]
 
 export function Industries() {

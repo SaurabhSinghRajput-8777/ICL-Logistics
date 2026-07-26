@@ -6,7 +6,8 @@ export interface ServiceSection {
 export interface ServiceData {
   title: string;
   slug: string;
-  image: string;
+  bannerImage: string;
+  contentImage?: string;
   sections: ServiceSection[];
 }
 
@@ -14,7 +15,8 @@ export const servicesData: Record<string, ServiceData> = {
   "air-freight": {
     title: "Air Freight",
     slug: "air-freight",
-    image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=2600&auto=format&fit=crop",
+    bannerImage: "/Assets/Services/Subsections/Air Freight/banner.png",
+    contentImage: "/Assets/Services/Subsections/Air Freight/s-air.jpg?v=2",
     sections: [
       {
         paragraphs: [
@@ -47,7 +49,8 @@ export const servicesData: Record<string, ServiceData> = {
   "ocean-freight": {
     title: "Ocean Freight",
     slug: "ocean-freight",
-    image: "https://images.unsplash.com/photo-1559297434-fae8a1916a79?q=80&w=2600&auto=format&fit=crop",
+    bannerImage: "/Assets/Services/Subsections/Ocean Freight/banner.jpg",
+    contentImage: "/Assets/Services/Subsections/Ocean Freight/s-ocean.jpg",
     sections: [
       {
         paragraphs: [
@@ -69,7 +72,8 @@ export const servicesData: Record<string, ServiceData> = {
   "road-and-rail-freight": {
     title: "Road and Rail Freight",
     slug: "road-and-rail-freight",
-    image: "https://images.unsplash.com/photo-1519003722824-194d4455a60c?q=80&w=2600&auto=format&fit=crop",
+    bannerImage: "/Assets/Services/Subsections/Road and Rail/banner.jpg",
+    contentImage: "/Assets/Services/Subsections/Road and Rail/s-road.png",
     sections: [
       {
         paragraphs: [
@@ -92,7 +96,8 @@ export const servicesData: Record<string, ServiceData> = {
   "buyers-consolidation": {
     title: "Buyers Consolidation",
     slug: "buyers-consolidation",
-    image: "https://images.unsplash.com/photo-1586528116311-ad8ed7c83a04?q=80&w=2600&auto=format&fit=crop",
+    bannerImage: "/Assets/Services/Subsections/Buyers Consolidation/banner.jpg",
+    contentImage: "/Assets/Services/Subsections/Buyers Consolidation/s-buyers.jpg",
     sections: [
       {
         paragraphs: [
@@ -112,7 +117,8 @@ export const servicesData: Record<string, ServiceData> = {
   "intermodal-multimodal-transport": {
     title: "Intermodal & Multimodal Transport",
     slug: "intermodal-multimodal-transport",
-    image: "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?q=80&w=2600&auto=format&fit=crop",
+    bannerImage: "/Assets/Services/Subsections/Intermodal and multimodal transports/banner.png",
+    contentImage: "/Assets/Services/Subsections/Intermodal and multimodal transports/s-intermodal.jpg",
     sections: [
       {
         paragraphs: [
@@ -131,7 +137,7 @@ export const servicesData: Record<string, ServiceData> = {
   "trade-fairs-events": {
     title: "Trade Fairs & Events",
     slug: "trade-fairs-events",
-    image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=2600&auto=format&fit=crop",
+    bannerImage: "/Assets/Services/Subsections/trade fares/Banner.jpg",
     sections: [
       {
         paragraphs: [
@@ -145,7 +151,7 @@ export const servicesData: Record<string, ServiceData> = {
   "transportation-management": {
     title: "Transportation Management",
     slug: "transportation-management",
-    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=2600&auto=format&fit=crop",
+    bannerImage: "/Assets/Services/Subsections/transportation management/Banner.jpg",
     sections: [
       {
         paragraphs: [
@@ -159,7 +165,8 @@ export const servicesData: Record<string, ServiceData> = {
   "lead-logistics-provider": {
     title: "Lead Logistics Provider (LLP)",
     slug: "lead-logistics-provider",
-    image: "https://images.unsplash.com/photo-1566843972142-a7fcb70de55a?q=80&w=2600&auto=format&fit=crop",
+    bannerImage: "/Assets/Services/Subsections/lead logistics provider/Banner.jpg",
+    contentImage: "/Assets/Services/Subsections/lead logistics provider/s-llp.png",
     sections: [
       {
         heading: "Managing your entire supply chain to meet changing business and customer needs",
@@ -181,7 +188,7 @@ export const servicesData: Record<string, ServiceData> = {
   "aid-relief-services": {
     title: "Aid & Relief Services",
     slug: "aid-relief-services",
-    image: "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?q=80&w=2600&auto=format&fit=crop",
+    bannerImage: "/Assets/Services/Subsections/aid and relief/Banner.jpg",
     sections: [
       {
         paragraphs: [
@@ -194,7 +201,8 @@ export const servicesData: Record<string, ServiceData> = {
   "customs-brokerage": {
     title: "Customs Brokerage",
     slug: "customs-brokerage",
-    image: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=2600&auto=format&fit=crop",
+    bannerImage: "/Assets/Services/Subsections/Custom Clearance/banner.jpg",
+    contentImage: "/Assets/Services/Subsections/Custom Clearance/s-Custom Clearance.jpg",
     sections: [
       {
         paragraphs: [
@@ -216,7 +224,8 @@ export const servicesData: Record<string, ServiceData> = {
   "cross-country-trade": {
     title: "Cross Country Trade",
     slug: "cross-country-trade",
-    image: "https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=2600&auto=format&fit=crop",
+    bannerImage: "/Assets/Services/Subsections/Cross country trade/Banner.jpg",
+    contentImage: "/Assets/Services/Subsections/Cross country trade/s-cross country.jpg",
     sections: [
       {
         paragraphs: [
@@ -234,7 +243,8 @@ export const servicesData: Record<string, ServiceData> = {
   "warehousing-and-distribution": {
     title: "Warehousing & Distribution",
     slug: "warehousing-and-distribution",
-    image: "https://images.unsplash.com/photo-1587293852726-70cdb56c2866?q=80&w=2600&auto=format&fit=crop",
+    bannerImage: "/Assets/Services/Subsections/Warehousing/banner.jpg",
+    contentImage: "/Assets/Services/Subsections/Warehousing/s-warehouse.jpg",
     sections: [
       {
         paragraphs: [
@@ -257,7 +267,8 @@ export const servicesData: Record<string, ServiceData> = {
   "customs-clearance": {
     title: "Customs Clearance",
     slug: "customs-clearance",
-    image: "https://images.unsplash.com/photo-1586528116311-ad8ed7c83a04?q=80&w=2600&auto=format&fit=crop",
+    bannerImage: "/Assets/Services/Subsections/Custom Clearance/banner.jpg",
+    contentImage: "/Assets/Services/Subsections/Custom Clearance/s-Custom Clearance.jpg",
     sections: [
       {
         paragraphs: [

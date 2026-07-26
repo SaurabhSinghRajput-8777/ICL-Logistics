@@ -48,7 +48,7 @@ export default function AboutPage() {
       <section className="relative h-[60vh] w-full overflow-hidden flex items-center justify-center bg-[#020C1B]">
         <motion.div style={{ y }} className="absolute inset-0 z-0">
           <Image 
-            src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=2600&auto=format&fit=crop"
+            src="/Assets/About/banner.jpg"
             alt="Global Logistics Hero"
             fill
             className="object-cover object-center grayscale-[40%]"
@@ -209,7 +209,7 @@ export default function AboutPage() {
             className="md:col-span-7 relative h-[500px] md:h-[700px] w-full"
           >
             <Image 
-              src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=2600&auto=format&fit=crop"
+              src="/Assets/About/content image.jpg"
               alt="Global Operations"
               fill
               className="object-cover grayscale-[20%]"

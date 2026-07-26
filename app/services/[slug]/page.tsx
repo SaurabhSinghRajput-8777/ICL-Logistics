@@ -32,7 +32,7 @@ export default function ServiceDetail() {
           className="absolute inset-0 z-0"
         >
           <Image 
-            src={service.image}
+            src={service.bannerImage}
             alt={service.title}
             fill
             className="object-cover object-center grayscale-[40%] opacity-40"
@@ -81,7 +81,7 @@ export default function ServiceDetail() {
                       className="w-full h-[300px] md:h-[450px] relative mb-16 rounded-sm overflow-hidden shadow-2xl"
                     >
                       <Image 
-                        src={service.image} 
+                        src={service.contentImage || service.bannerImage} 
                         alt={`${service.title} detail`} 
                         fill 
                         className="object-cover hover:scale-105 transition-transform duration-[2s]"
@@ -155,7 +155,7 @@ export default function ServiceDetail() {
                                 className="w-full h-[300px] md:h-[450px] relative my-16 rounded-sm overflow-hidden shadow-2xl"
                               >
                                 <Image 
-                                  src={service.image} 
+                                  src={service.contentImage || service.bannerImage} 
                                   alt={`${service.title} detail`} 
                                   fill 
                                   className="object-cover hover:scale-105 transition-transform duration-[2s]"

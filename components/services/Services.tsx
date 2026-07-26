@@ -10,25 +10,25 @@ const SERVICES = [
     title: "AIR FREIGHT",
     slug: "air-freight",
     description: "Rapid, secure, and time-critical global air transport for your most urgent cargo needs.",
-    image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=2600&auto=format&fit=crop",
+    image: "/Assets/Home Page/Air Freight.jpg",
   },
   {
     title: "OCEAN FREIGHT",
     slug: "ocean-freight",
     description: "Cost-effective, high-volume marine shipping solutions connecting major global ports.",
-    image: "https://images.unsplash.com/photo-1559297434-fae8a1916a79?q=80&w=2600&auto=format&fit=crop",
+    image: "/Assets/Home Page/Ocean Freight.jpg?v=2",
   },
   {
     title: "WAREHOUSING",
     slug: "warehousing-and-distribution",
     description: "Strategic storage and distribution hubs designed to optimize your supply chain flow.",
-    image: "https://images.unsplash.com/photo-1587293852726-70cdb56c2866?q=80&w=2600&auto=format&fit=crop",
+    image: "/Assets/Home Page/Warehousing.jpg",
   },
   {
     title: "CUSTOMS CLEARANCE",
     slug: "customs-clearance",
     description: "Seamless border transitions with expert handling of international trade compliance.",
-    image: "https://images.unsplash.com/photo-1586528116311-ad8ed7c83a04?q=80&w=2600&auto=format&fit=crop",
+    image: "/Assets/Home Page/Custom Clearance.jpg",
   }
 ]
 

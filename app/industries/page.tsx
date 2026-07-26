@@ -10,52 +10,52 @@ const ALL_INDUSTRIES = [
   {
     title: "Automotive",
     description: "Comprehensive supply chain solutions tailored for OEMs, Tier 1 suppliers, and global aftermarket distribution. We optimize inbound manufacturing flows and outbound vehicle logistics to accelerate your time-to-market.",
-    image: "https://images.unsplash.com/photo-1617788138017-80ad40651399?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Industries/Automotive.jpg"
   },
   {
     title: "Building Materials",
     description: "Heavy-duty logistics engineered for the construction sector. From raw materials to finished structural components, we ensure your site receives exactly what it needs, exactly when it needs it.",
-    image: "https://images.unsplash.com/photo-1541888086925-0c1a01d60f41?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Industries/Building material.jpg"
   },
   {
     title: "Chemicals",
     description: "Safe, compliant, and highly specialized transport for hazardous and non-hazardous chemical products. Our stringent safety protocols guarantee environmental compliance and secure transit.",
-    image: "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Industries/Chemical.jpg"
   },
   {
     title: "Consumer Products",
     description: "High-velocity fulfillment and distribution networks designed to keep pace with dynamic consumer demand, seasonal spikes, and the rigorous demands of modern e-commerce.",
-    image: "https://images.unsplash.com/photo-1601598851547-4302969d0614?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Industries/Consumer Products.jpg"
   },
   {
     title: "Electronics",
     description: "Secure, temperature-controlled, and anti-static logistics for highly sensitive tech components and finished devices, protecting your high-value inventory from origin to destination.",
-    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Industries/Electronics.jpg"
   },
   {
     title: "Healthcare",
     description: "Precision cold-chain logistics and GDP-compliant transport ensuring the absolute integrity of critical medical supplies, pharmaceuticals, and life-saving equipment.",
-    image: "https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Industries/Healthcare.jpg"
   },
   {
     title: "Industrial",
     description: "Expert project cargo and heavy-lift logistics for massive machinery, manufacturing equipment, and complex industrial relocations across challenging global terrains.",
-    image: "https://images.unsplash.com/photo-1565514020179-026b92b84bb6?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Industries/Industrial.jpg"
   },
   {
     title: "Oil & Gas",
     description: "Rugged, resilient logistics support for upstream, midstream, and downstream energy operations. We deliver critical components to some of the world's most remote locations.",
-    image: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Industries/Oil and Gas.jpg"
   },
   {
     title: "Retail",
     description: "Omnichannel retail logistics solutions that synchronize your supply chain, ensuring your store shelves are always stocked and your customers remain thoroughly satisfied.",
-    image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Industries/Retail.jpg"
   },
   {
     title: "Telecommunications",
     description: "Rapid deployment logistics for 5G network infrastructure, server racks, and critical telecom equipment, minimizing downtime and accelerating global connectivity.",
-    image: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Industries/Telecommunication.jpg"
   }
 ]
 
@@ -67,7 +67,7 @@ export default function IndustriesPage() {
       {/* Hero Section */}
       <section className="relative w-full h-[60vh] flex items-center justify-center overflow-hidden bg-[#020C1B]">
         <Image
-          src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?q=80&w=2600&auto=format&fit=crop"
+          src="/Assets/Industries/Banner.jpg"
           alt="Industries We Serve"
           fill
           className="object-cover opacity-40 grayscale-[50%]"

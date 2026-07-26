@@ -12,74 +12,73 @@ const ALL_SERVICES = [
     title: "Air Freight",
     slug: "air-freight",
     description: "Fast, reliable, and secure air freight solutions across the globe.",
-    image: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Services/Air Freight.jpg"
   },
   {
     title: "Ocean Freight",
     slug: "ocean-freight",
     description: "Cost-effective ocean freight forwarding for large volume cargo.",
-    image: "https://images.unsplash.com/photo-1559297434-fae8a1916a79?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Services/Ocean Freight.jpg"
   },
   {
     title: "Warehousing & Distribution",
     slug: "warehousing-and-distribution",
     description: "Strategic storage and distribution hubs designed to optimize your supply chain.",
-    image: "https://images.unsplash.com/photo-1587293852726-70cdb56c2866?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Services/Warehousing.png"
   },
   {
     title: "Customs Clearance",
     slug: "customs-clearance",
     description: "Expert customs clearance ensuring compliant and smooth border crossings.",
-    image: "https://images.unsplash.com/photo-1586528116311-ad8ed7c83a04?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Services/Custom Clearance.jpg"
   },
   {
     title: "Road and Rail Freight",
     slug: "road-and-rail-freight",
     description: "Seamless inland transportation for complete end-to-end delivery.",
-    image: "https://images.unsplash.com/photo-1519003722824-194d4455a60c?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Services/Road and Rail.jpg"
   },
   {
     title: "Buyers Consolidation",
     slug: "buyers-consolidation",
     description: "Optimized cargo consolidation to reduce costs and improve transit times.",
-    image: "https://images.unsplash.com/photo-1586528116311-ad8ed7c83a04?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Services/Buyers Consolidation.jpg"
   },
   {
     title: "Intermodal & Multimodal Transport",
     slug: "intermodal-multimodal-transport",
     description: "Integrated transport solutions maximizing efficiency and flexibility.",
-    image: "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Services/Intermodal and multimodal transports.jpg"
   },
   {
     title: "Trade Fairs & Events",
     slug: "trade-fairs-events",
     description: "Specialized logistics for exhibitions, trade fairs, and global events.",
-    image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Services/trade fares.jpg"
   },
   {
     title: "Transportation Management",
     slug: "transportation-management",
     description: "Strategic management of your entire transportation network.",
-    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Services/transportation management.jpg"
   },
   {
     title: "Lead Logistics Provider (LLP)",
     slug: "lead-logistics-provider",
     description: "Comprehensive 4PL solutions managing your entire supply chain.",
-    image: "https://images.unsplash.com/photo-1566843972142-a7fcb70de55a?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Services/lead logistics provider.jpg"
   },
   {
     title: "Aid & Relief Services",
     slug: "aid-relief-services",
     description: "Time-critical logistics support for humanitarian aid and relief operations.",
-    image: "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Services/aid and relief.jpg"
   },
-
   {
     title: "Cross Country Trade",
     slug: "cross-country-trade",
     description: "Facilitating complex international trade between multiple countries.",
-    image: "https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=2600&auto=format&fit=crop"
+    image: "/Assets/Services/Cross country trade.jpg"
   }
 ]
 
@@ -91,7 +90,7 @@ export default function ServicesPage() {
       {/* Hero Section */}
       <section className="relative w-full h-[60vh] flex items-center justify-center overflow-hidden bg-[#020C1B]">
         <Image
-          src="https://images.unsplash.com/photo-1586528116311-ad8ed7c83a04?q=80&w=2600&auto=format&fit=crop"
+          src="/Assets/Services/banner.jpg"
           alt="Our Services"
           fill
           className="object-cover opacity-40"
