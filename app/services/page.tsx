@@ -96,12 +96,12 @@ export default function ServicesPage() {
           className="object-cover opacity-40"
           unoptimized
         />
-        <div className="relative z-10 text-center px-6 max-w-4xl mx-auto mt-20">
+        <div className="relative z-10 text-center px-6 max-w-4xl mx-auto pt-14 md:pt-24">
           <motion.h1 
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
-            className="text-5xl md:text-7xl font-black tracking-tighter text-white uppercase mb-6"
+            className="text-[12vw] md:text-7xl font-black tracking-tighter text-white uppercase mb-2 md:mb-6 leading-[0.9]"
           >
             Our Services
           </motion.h1>
@@ -117,7 +117,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Services Grid */}
-      <section className="py-24 px-8 md:px-16 max-w-[1600px] mx-auto">
+      <section className="py-16 md:py-24 px-8 md:px-16 max-w-[1600px] mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {ALL_SERVICES.map((service, index) => (
             <motion.div
@@ -137,17 +137,17 @@ export default function ServicesPage() {
                 />
                 
                 <div className="absolute inset-0 flex flex-col justify-end p-8">
-                  <h3 className="text-2xl font-black tracking-tight text-white uppercase mb-4 transform transition-transform duration-500 group-hover:-translate-y-4">
+                  <h3 className="text-2xl font-black tracking-tight text-white uppercase mb-4 transform transition-transform duration-500 md:group-hover:-translate-y-4">
                     {service.title}
                   </h3>
                   
                   <div className="overflow-hidden">
-                    <p className="text-gray-300 text-sm font-medium leading-relaxed opacity-0 translate-y-8 transition-all duration-500 group-hover:opacity-100 group-hover:translate-y-0 h-0 group-hover:h-auto">
+                    <p className="text-gray-300 text-sm font-medium leading-relaxed opacity-100 h-auto md:opacity-0 md:translate-y-8 md:h-0 transition-all duration-500 md:group-hover:opacity-100 md:group-hover:translate-y-0 md:group-hover:h-auto">
                       {service.description}
                     </p>
                   </div>
                   
-                  <div className="absolute bottom-8 right-8 text-white opacity-0 transform translate-x-4 transition-all duration-500 group-hover:opacity-100 group-hover:translate-x-0">
+                  <div className="absolute bottom-6 right-6 md:bottom-8 md:right-8 text-white opacity-100 md:opacity-0 transform md:translate-x-4 transition-all duration-500 md:group-hover:opacity-100 md:group-hover:translate-x-0">
                     <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                     </svg>

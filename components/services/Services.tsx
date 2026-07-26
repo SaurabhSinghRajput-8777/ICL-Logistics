@@ -62,25 +62,28 @@ export function Services() {
               <div className="absolute inset-0 bg-black/20 group-hover:bg-black/60 transition-colors duration-700"></div>
 
               {/* The Text Overlay */}
-              <div className="absolute inset-0 p-8 md:p-12 flex items-center justify-between">
+              <div className="absolute inset-0 p-6 md:p-12 flex flex-col justify-end md:justify-center">
                 
-                <div className="flex flex-col justify-center max-w-3xl relative transform transition-transform duration-700 group-hover:-translate-y-6">
-                  <h3 className="text-4xl md:text-[64px] leading-[0.85] font-black tracking-tighter text-white uppercase transition-transform duration-700">
-                    {service.title}
-                  </h3>
-                  <div className="absolute top-full left-0 mt-6 w-full pr-8">
-                    <p className="text-white/90 text-lg md:text-xl font-medium opacity-0 group-hover:opacity-100 transition-all duration-700 transform translate-y-4 group-hover:translate-y-0">
-                      {service.description}
-                    </p>
-                  </div>
-                </div>
-                
-                <div className="text-white transform transition-transform duration-500 group-hover:translate-x-4">
-                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="square" strokeLinejoin="miter">
+                {/* Arrow Icon */}
+                <div className="absolute top-6 right-6 md:top-1/2 md:-translate-y-1/2 md:right-12 text-white transform transition-transform duration-500 md:group-hover:translate-x-4">
+                  <svg className="w-6 h-6 md:w-8 md:h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="square" strokeLinejoin="miter">
                     <path d="M5 12h14"></path>
                     <path d="m12 5 7 7-7 7"></path>
                   </svg>
                 </div>
+
+                <div className="flex flex-col relative transform transition-transform duration-700 md:group-hover:-translate-y-6 max-w-[90%] md:max-w-3xl">
+                  <h3 className="text-2xl md:text-[64px] leading-tight md:leading-[0.85] font-black tracking-tighter text-white uppercase transition-transform duration-700 mb-2 md:mb-0">
+                    {service.title}
+                  </h3>
+                  
+                  <div className="relative md:absolute md:top-full left-0 md:mt-6 w-full md:pr-8">
+                    <p className="text-white/90 text-sm md:text-xl font-medium opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-700 transform translate-y-0 md:translate-y-4 md:group-hover:translate-y-0 line-clamp-3 md:line-clamp-none">
+                      {service.description}
+                    </p>
+                  </div>
+                </div>
+
               </div>
             </motion.div>
           </Link>

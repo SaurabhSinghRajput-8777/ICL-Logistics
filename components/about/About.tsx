@@ -7,9 +7,9 @@ import { motion } from "framer-motion"
 
 export function About() {
   return (
-    <section className="w-full bg-[#EAEAEA] pt-40 pb-20 px-8 md:px-16 overflow-hidden">
+    <section className="w-full bg-[#EAEAEA] py-12 md:py-20 px-8 md:px-16 overflow-hidden">
       
-      <div className="flex flex-col lg:flex-row justify-between gap-12">
+      <div className="flex flex-col lg:flex-row justify-between gap-8 lg:gap-12">
         {/* Left Side: Typography */}
         <div className="w-full lg:w-[40%] flex flex-col justify-start max-w-4xl">
 
@@ -18,7 +18,7 @@ export function About() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
-            className="text-6xl md:text-[80px] lg:text-[85px] leading-[0.9] font-black tracking-tighter uppercase mb-8 text-[#0A192F]"
+            className="text-5xl md:text-[80px] lg:text-[85px] leading-[0.9] font-black tracking-tighter uppercase mb-8 text-[#0A192F]"
           >
             Welcome<br/>
             To ICL
@@ -58,7 +58,7 @@ export function About() {
         </div>
 
         {/* Right Side: Image matching content height */}
-        <div className="w-full lg:w-[60%] flex items-stretch mt-16 lg:mt-0">
+        <div className="w-full lg:w-[60%] flex items-stretch mt-4 lg:mt-0">
           <motion.div
             initial={{ scale: 1.05, opacity: 0 }}
             whileInView={{ scale: 1, opacity: 1 }}

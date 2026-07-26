@@ -41,7 +41,7 @@ export default function ServiceDetail() {
           <div className="absolute inset-0 bg-[#0A192F]/60"></div>
         </motion.div>
         
-        <div className="relative z-10 text-center px-8 flex flex-col items-center mt-20">
+        <div className="relative z-10 text-center px-8 flex flex-col items-center pt-14 md:pt-24">
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -54,7 +54,7 @@ export default function ServiceDetail() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-            className="text-5xl md:text-7xl font-black tracking-tighter text-white uppercase"
+            className="text-[10vw] md:text-7xl font-black tracking-tighter text-white uppercase leading-[0.9]"
           >
             {service.title}
           </motion.h1>
@@ -62,8 +62,8 @@ export default function ServiceDetail() {
       </section>
 
       {/* Two Column Content Layout */}
-      <section className="py-24 px-8 md:px-16 max-w-[1600px] mx-auto">
-        <div className="flex flex-col lg:flex-row gap-16 lg:gap-24 items-start">
+      <section className="py-16 md:py-24 px-8 md:px-16 max-w-[1600px] mx-auto">
+        <div className="flex flex-col lg:flex-row gap-8 md:gap-16 lg:gap-24 items-start">
           
           {/* Left Column: Rich Text Content */}
           <div className="w-full lg:w-2/3">
@@ -78,7 +78,7 @@ export default function ServiceDetail() {
                       whileInView={{ opacity: 1, scale: 1 }}
                       viewport={{ once: true, margin: "-100px" }}
                       transition={{ duration: 0.8, ease: "easeOut" }}
-                      className="w-full h-[300px] md:h-[450px] relative mb-16 rounded-sm overflow-hidden shadow-2xl"
+                      className="w-full h-[300px] md:h-[450px] relative mb-8 md:mb-16 rounded-sm overflow-hidden shadow-2xl"
                     >
                       <Image 
                         src={service.contentImage || service.bannerImage} 
@@ -95,7 +95,7 @@ export default function ServiceDetail() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, margin: "-100px" }}
                     transition={{ duration: 0.8, delay: idx * 0.1, ease: "easeOut" }}
-                    className="mb-16"
+                    className="mb-8 md:mb-16"
                   >
                     {section.heading && (
                       <div className="mb-8">
@@ -106,7 +106,7 @@ export default function ServiceDetail() {
                       </div>
                     )}
                     
-                    <div className="space-y-8">
+                    <div className="space-y-6 md:space-y-8">
                       {section.paragraphs.map((para, pIdx) => {
                         // Check if the paragraph is a bullet point
                         if (para.trim().startsWith("•")) {
@@ -152,7 +152,7 @@ export default function ServiceDetail() {
                                 whileInView={{ opacity: 1, scale: 1 }}
                                 viewport={{ once: true, margin: "-100px" }}
                                 transition={{ duration: 0.8, ease: "easeOut" }}
-                                className="w-full h-[300px] md:h-[450px] relative my-16 rounded-sm overflow-hidden shadow-2xl"
+                                className="w-full h-[300px] md:h-[450px] relative my-8 md:my-16 rounded-sm overflow-hidden shadow-2xl"
                               >
                                 <Image 
                                   src={service.contentImage || service.bannerImage} 
@@ -164,7 +164,7 @@ export default function ServiceDetail() {
                               </motion.div>
                             )}
 
-                            <p className="text-lg md:text-xl leading-[1.8] whitespace-pre-wrap text-gray-600 font-medium">
+                            <p className="text-lg md:text-xl leading-[1.8] whitespace-pre-wrap text-gray-600 font-medium text-justify">
                               {isFirstParagraph && dropCapElement && (
                                 <span className="text-6xl md:text-7xl font-black text-[#0A192F] mr-3 float-left leading-[0.8] mt-1.5">
                                   {dropCapElement}

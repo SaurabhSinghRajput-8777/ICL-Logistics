@@ -14,7 +14,7 @@ export default function ContactPage() {
       {/* Hero Section */}
       <section className="relative w-full h-[50vh] flex items-center justify-center overflow-hidden bg-[#020C1B]">
         <Image
-          src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=2600&auto=format&fit=crop"
+          src="/Assets/banner-getaquote.jpg"
           alt="Contact IC Logistics"
           fill
           className="object-cover opacity-30 grayscale-[50%]"

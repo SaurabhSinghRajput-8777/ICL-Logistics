@@ -20,9 +20,9 @@ export function Philosophy() {
     return () => clearInterval(timer)
   }, [])
   return (
-    <section className="w-full bg-white py-24 px-8 md:px-16 overflow-hidden">
+    <section className="w-full bg-white py-12 md:py-24 px-8 md:px-16 overflow-hidden">
       
-      <div className="flex flex-col lg:flex-row-reverse justify-between gap-12">
+      <div className="flex flex-col lg:flex-row-reverse justify-between gap-8 lg:gap-12">
         
         {/* Right Side: Typography and Text */}
         <div className="w-full lg:w-1/2 flex flex-col justify-start max-w-4xl lg:pl-12">
@@ -41,7 +41,7 @@ export function Philosophy() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-5xl md:text-[65px] font-black tracking-tighter text-[#0A192F] uppercase leading-[1.05] mb-12"
+            className="text-4xl md:text-[65px] font-black tracking-tighter text-[#0A192F] uppercase leading-[1.05] mb-12"
           >
             Precision in Motion. <br/>
             Trust in Delivery.
@@ -85,13 +85,13 @@ export function Philosophy() {
         </div>
 
         {/* Left Side: Image matching content height */}
-        <div className="w-full lg:w-1/2 flex items-stretch mt-16 lg:mt-0">
+        <div className="w-full lg:w-1/2 flex items-stretch mt-4 lg:mt-0">
           <motion.div
             initial={{ scale: 1.05, opacity: 0 }}
             whileInView={{ scale: 1, opacity: 1 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
-            className="relative w-full h-[60vh] lg:h-full min-h-[500px]"
+            className="relative w-full h-[50vh] md:h-[60vh] lg:h-full min-h-[350px] md:min-h-[500px]"
           >
             <Image
               src="/Assets/Home Page/Philosophy.jpg?v=2"

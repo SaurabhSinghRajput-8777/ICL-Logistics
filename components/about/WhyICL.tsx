@@ -20,9 +20,9 @@ const REASONS = [
 
 export function WhyICL() {
   return (
-    <section className="w-full bg-gradient-to-br from-[#0A192F] to-[#020C1B] text-[#EAEAEA] py-20 px-8 md:px-16 overflow-hidden">
+    <section className="w-full bg-gradient-to-br from-[#0A192F] to-[#020C1B] text-[#EAEAEA] py-16 md:py-20 px-8 md:px-16 overflow-hidden">
       
-      <p className="text-sm tracking-[0.3em] font-semibold uppercase mb-24 opacity-50">
+      <p className="text-sm tracking-[0.3em] font-semibold uppercase mb-12 md:mb-20 opacity-50">
         The ICL Standard
       </p>
 
@@ -34,9 +34,9 @@ export function WhyICL() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
-            className="border-t border-white/10 py-10 flex flex-col md:flex-row md:items-baseline gap-6 md:gap-16"
+            className="border-t border-white/10 pt-10 pb-10 last:pb-0 flex flex-col md:flex-row md:items-baseline gap-6 md:gap-16"
           >
-            <h3 className="text-5xl md:text-[72px] leading-[0.85] font-black tracking-tighter uppercase w-full md:w-1/2">
+            <h3 className="text-4xl md:text-[72px] leading-[0.85] font-black tracking-tighter uppercase w-full md:w-1/2">
               {reason.title}
             </h3>
             

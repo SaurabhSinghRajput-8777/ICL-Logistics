@@ -74,12 +74,12 @@ export default function IndustriesPage() {
           unoptimized
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#020C1B]/80 via-transparent to-[#020C1B]/80"></div>
-        <div className="relative z-10 text-center px-6 max-w-4xl mx-auto mt-20">
+        <div className="relative z-10 text-center px-6 max-w-4xl mx-auto pt-14 md:pt-24">
           <motion.h1 
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
-            className="text-5xl md:text-7xl font-black tracking-tighter text-white uppercase mb-6"
+            className="text-[10vw] md:text-7xl font-black tracking-tighter text-white uppercase mb-2 md:mb-6 leading-[0.9]"
           >
             Industries We Serve
           </motion.h1>
@@ -95,7 +95,7 @@ export default function IndustriesPage() {
       </section>
 
       {/* Industries Grid */}
-      <section className="py-24 px-8 md:px-16 max-w-[1600px] mx-auto">
+      <section className="py-12 md:py-24 px-8 md:px-16 max-w-[1600px] mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
           {ALL_INDUSTRIES.map((industry, index) => (
             <motion.div
@@ -104,7 +104,8 @@ export default function IndustriesPage() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.7, delay: (index % 3) * 0.15, ease: "easeOut" }}
-              className="group relative block w-full h-[280px] overflow-hidden rounded-sm bg-[#020C1B] cursor-pointer"
+              className="group relative block w-full h-[280px] overflow-hidden rounded-sm bg-[#020C1B] cursor-pointer focus:outline-none"
+              tabIndex={0}
             >
               <Image
                 src={industry.image}
@@ -117,13 +118,13 @@ export default function IndustriesPage() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent transition-opacity duration-500 group-hover:opacity-80"></div>
               
               <div className="absolute inset-0 flex flex-col justify-end p-6 md:p-8">
-                <div className="transform transition-transform duration-500 group-hover:-translate-y-2">
+                <div className="transform transition-transform duration-500 group-hover:-translate-y-2 group-focus:-translate-y-2 group-active:-translate-y-2">
                   <h3 className="text-2xl md:text-3xl font-black tracking-tighter text-white uppercase mb-3">
                     {industry.title}
                   </h3>
                   
                   <div className="overflow-hidden">
-                    <p className="text-gray-200 text-sm md:text-base font-medium leading-relaxed opacity-0 translate-y-8 transition-all duration-500 group-hover:opacity-100 group-hover:translate-y-0 h-0 group-hover:h-auto">
+                    <p className="text-gray-200 text-sm md:text-base font-medium leading-relaxed opacity-0 translate-y-8 h-0 transition-all duration-500 group-hover:opacity-100 group-hover:translate-y-0 group-hover:h-auto group-focus:opacity-100 group-focus:translate-y-0 group-focus:h-auto group-active:opacity-100 group-active:translate-y-0 group-active:h-auto text-justify">
                       {industry.description}
                     </p>
                   </div>

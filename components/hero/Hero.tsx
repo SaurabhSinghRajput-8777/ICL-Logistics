@@ -21,6 +21,7 @@ export function Hero() {
           src="/hero_backgrounds/bg-1.png"
           alt="Hero Background Desktop"
           fill
+          sizes="100vw"
           className="hidden md:block object-cover object-center"
           priority
         />
@@ -29,6 +30,7 @@ export function Hero() {
           src="/hero_backgrounds/bg-2.png"
           alt="Hero Background Mobile"
           fill
+          sizes="100vw"
           className="block md:hidden object-cover object-top"
           priority
         />
@@ -39,7 +41,7 @@ export function Hero() {
 
 
       {/* Foreground Typography */}
-      <div className="relative z-20 w-full h-full flex flex-col justify-end px-8 md:px-16 pb-16 md:pb-24 pointer-events-none">
+      <div className="relative z-20 w-full h-full flex flex-col justify-end px-8 md:px-16 pb-12 md:pb-24 pointer-events-none">
         <div className="pointer-events-auto text-white max-w-4xl">
           
           <motion.div

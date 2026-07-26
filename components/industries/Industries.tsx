@@ -28,7 +28,7 @@ export function Industries() {
 
   return (
     <section 
-      className="relative w-full bg-[#020C1B] py-32 px-8 md:px-16 overflow-hidden"
+      className="relative w-full bg-[#020C1B] py-16 md:py-32 px-8 md:px-16 overflow-hidden"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
     >
@@ -70,7 +70,7 @@ export function Industries() {
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 0.8, delay: index * 0.1, ease: [0.16, 1, 0.3, 1] }}
             onMouseEnter={() => setActiveIndex(index)}
-            className="relative border-none md:border-b md:border-white/20 py-16 md:py-6 cursor-pointer group overflow-hidden md:overflow-visible flex items-center justify-center md:justify-start"
+            className="relative border-none md:border-b md:border-white/20 py-12 md:py-6 cursor-pointer group overflow-hidden md:overflow-visible flex items-center justify-center md:justify-start"
           >
             {/* Mobile Image Background */}
             <div className="absolute inset-0 z-0 block md:hidden">

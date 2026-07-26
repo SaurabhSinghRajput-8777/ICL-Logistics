@@ -3,7 +3,7 @@ import Link from "next/link"
 
 export function Footer() {
   return (
-    <footer className="w-full bg-gradient-to-br from-[#0A192F] to-[#020C1B] text-[#EAEAEA] pt-32 pb-12 px-8 md:px-16 flex flex-col justify-between min-h-[70vh]">
+    <footer className="w-full bg-gradient-to-br from-[#0A192F] to-[#020C1B] text-[#EAEAEA] pt-16 md:pt-32 pb-12 px-8 md:px-16 flex flex-col justify-between min-h-[70vh]">
       
       {/* 4-Column Content Layout */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 mb-32">
@@ -63,7 +63,6 @@ export function Footer() {
         {/* Column 4: Regional Office */}
         <div className="flex flex-col">
           <h4 className="text-lg tracking-widest font-bold uppercase mb-6 opacity-0 hidden lg:block">Info (Spacer)</h4>
-          <h4 className="text-lg tracking-widest font-bold uppercase mb-6 lg:hidden">Info</h4>
           <div className="flex flex-col text-sm text-gray-400 font-medium leading-relaxed gap-6">
             <div>
               <p className="font-bold text-white mb-2 italic">Regional Office – Delhi</p>
