@@ -9,7 +9,7 @@ import { Quote } from "lucide-react"
 
 const TESTIMONIALS = [
   {
-    quote: "IC Logistics has consistently delivered our international shipments on time with exceptional professionalism.",
+    quote: "ICL has consistently delivered our international shipments on time with exceptional professionalism.",
     author: "Manufacturing Client",
   },
   {

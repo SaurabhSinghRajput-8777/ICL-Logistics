@@ -12,7 +12,7 @@ export function Footer() {
         <div className="flex flex-col">
           <h4 className="text-lg tracking-widest font-bold uppercase mb-6">About Us</h4>
           <p className="text-sm text-gray-400 font-medium leading-relaxed mb-8 max-w-sm">
-            Established in Gurgaon, IC Logistics is India's foremost global logistics and supply chain partner, delivering excellence across industries, through an integration of empowered people, processes and technology.
+            Established in Gurgaon, Info, Capital & Logistics is India's foremost global logistics and supply chain partner, delivering excellence across industries, through an integration of empowered people, processes and technology.
           </p>
           <div className="flex items-center gap-4 text-gray-400">
             <Link href="#" className="hover:text-white transition-colors p-2 bg-white/5 rounded-full hover:bg-white/10">
@@ -81,8 +81,9 @@ export function Footer() {
 
       {/* Massive Brand Typeface & Copyright */}
       <div className="flex flex-col">
-        <h2 className="text-[12vw] leading-[0.8] font-black tracking-tighter uppercase whitespace-nowrap overflow-hidden">
-          IC LOGISTICS
+        <h2 className="text-[28vw] md:text-[6.5vw] leading-[0.8] font-black tracking-tighter uppercase whitespace-nowrap overflow-hidden">
+          <span className="block md:hidden">ICL</span>
+          <span className="hidden md:block">INFO, CAPITAL & LOGISTICS</span>
         </h2>
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mt-8 text-xs tracking-[0.2em] uppercase opacity-50 border-t border-white/10 pt-8">
           <p>Copyright © ICL (Info, Capital & Logistics Co) {new Date().getFullYear()}.</p>

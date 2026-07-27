@@ -48,7 +48,7 @@ export default function ServiceDetail() {
             transition={{ duration: 0.8, ease: "easeOut" }}
             className="text-sm tracking-[0.3em] font-semibold text-gray-300 uppercase mb-6"
           >
-            IC Logistics Services
+            ICL Services
           </motion.p>
           <motion.h1 
             initial={{ opacity: 0, y: 30 }}

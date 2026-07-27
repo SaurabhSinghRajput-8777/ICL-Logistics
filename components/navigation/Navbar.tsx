@@ -134,7 +134,7 @@ export function Navbar() {
         >
           <Image 
             src="/logos/ICL Logo bg removed.png" 
-            alt="IC Logistics" 
+            alt="Info, Capital & Logistics" 
             width={300} 
             height={100} 
             className={`h-16 md:h-20 w-auto object-contain transition-all duration-500 ${!showBackground ? 'brightness-0 invert' : ''}`}

@@ -77,17 +77,17 @@ export const servicesData: Record<string, ServiceData> = {
     sections: [
       {
         paragraphs: [
-          "With a focus on developing its asset led business with integrated logistics infrastructure, including overland haulage, IC Logistics has invested in its own fleet of trucks. This truck fleet:",
+          "With a focus on developing its asset led business with integrated logistics infrastructure, including overland haulage, ICL has invested in its own fleet of trucks. This truck fleet:",
           "• Extends our services to remote regions in India\n• Allows for efficient and timely delivery\n• Saves on additional third party costs such as insurance and storage",
-          "Road connectivity is a vital part of IC Logistics's integrated supply chain services and logistics solutions. With international expertise in analysis and management of the transport supply chain and reach across India, we deliver cost-effective solutions that meet business transport requirements."
+          "Road connectivity is a vital part of ICL's integrated supply chain services and logistics solutions. With international expertise in analysis and management of the transport supply chain and reach across India, we deliver cost-effective solutions that meet business transport requirements."
         ]
       },
       {
         heading: "Rail",
         paragraphs: [
-          "IC Logistics leverages India's well established rail network - the 5th largest in the world - to optimize the overland transport flow of goods. Our integrated supply chain strategy is to build complimentary railway services linking key road and port corridors.",
-          "Rail cargo haulage service by IC Logistics currently consists of hiring rakes and handling dedicated wagon loads. Keeping with our asset ownership strategy, however, ICL shall invest in dedicated rail cargo terminals and have ownership rakes along with the Indian Railways. This will allow us to optimize savings and streamline delivery.",
-          "Our overland services are fully integrated with other services such as supply chain consultancy, sea freight, air freight, and warehousing. With a unique balance of service, cost and reach across India, IC Logistics is the preferred road and rail logistical partner for leading multinational parties."
+          "ICL leverages India's well established rail network - the 5th largest in the world - to optimize the overland transport flow of goods. Our integrated supply chain strategy is to build complimentary railway services linking key road and port corridors.",
+          "Rail cargo haulage service by ICL currently consists of hiring rakes and handling dedicated wagon loads. Keeping with our asset ownership strategy, however, ICL shall invest in dedicated rail cargo terminals and have ownership rakes along with the Indian Railways. This will allow us to optimize savings and streamline delivery.",
+          "Our overland services are fully integrated with other services such as supply chain consultancy, sea freight, air freight, and warehousing. With a unique balance of service, cost and reach across India, ICL is the preferred road and rail logistical partner for leading multinational parties."
         ]
       }
     ]
@@ -248,7 +248,7 @@ export const servicesData: Record<string, ServiceData> = {
     sections: [
       {
         paragraphs: [
-          "Strategic warehousing and distribution are critical components of a modern, resilient supply chain. At IC Logistics, we provide state-of-the-art facilities engineered to protect your inventory, streamline order fulfillment, and accelerate delivery timelines across regional and global markets.",
+          "Strategic warehousing and distribution are critical components of a modern, resilient supply chain. At Info, Capital & Logistics, we provide state-of-the-art facilities engineered to protect your inventory, streamline order fulfillment, and accelerate delivery timelines across regional and global markets.",
           "Our integrated approach ensures that from the moment your goods arrive at our docks to the final mile of delivery, every step is optimized for efficiency and full visibility."
         ]
       },
