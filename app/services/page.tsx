@@ -5,7 +5,7 @@ import { Navbar } from "@/components/navigation/Navbar"
 import { Footer } from "@/components/footer/Footer"
 import Image from "next/image"
 import Link from "next/link"
-import { motion } from "framer-motion"
+import { motion, useInView } from "framer-motion"
 
 const ALL_SERVICES = [
   {
@@ -82,6 +82,52 @@ const ALL_SERVICES = [
   }
 ]
 
+function ServiceCard({ service, index }: { service: any, index: number }) {
+  const ref = React.useRef(null)
+  const isInView = useInView(ref, { margin: "-49% 0px -49% 0px" })
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 30 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-50px" }}
+      transition={{ duration: 0.6, delay: (index % 3) * 0.1, ease: "easeOut" }}
+    >
+      <Link 
+        ref={ref}
+        href={`/services/${service.slug}`} 
+        className="group relative block w-full h-[280px] overflow-hidden rounded-sm bg-[#020C1B]"
+      >
+        <Image
+          src={service.image}
+          alt={service.title}
+          fill
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+          className={`object-cover transition-all duration-1000 md:scale-100 md:opacity-60 md:group-hover:scale-110 md:group-hover:opacity-30 ${isInView ? "scale-110 opacity-30" : "scale-100 opacity-60"}`}
+        />
+        
+        <div className="absolute inset-0 flex flex-col justify-end p-8">
+          <h3 className={`text-2xl font-black tracking-tight text-white uppercase mb-4 transform transition-all duration-500 md:translate-y-0 md:group-hover:-translate-y-4 ${isInView ? "-translate-y-4" : "translate-y-0"}`}>
+            {service.title}
+          </h3>
+          
+          <div className="overflow-hidden">
+            <p className={`text-gray-300 text-sm font-medium leading-relaxed transition-all duration-500 md:opacity-0 md:translate-y-8 md:max-h-0 md:group-hover:opacity-100 md:group-hover:translate-y-0 md:group-hover:max-h-40 ${isInView ? "opacity-100 translate-y-0 max-h-40" : "opacity-0 translate-y-8 max-h-0"}`}>
+              {service.description}
+            </p>
+          </div>
+          
+          <div className={`absolute top-6 right-6 md:top-8 md:right-8 text-white transform transition-all duration-500 md:opacity-0 md:translate-x-4 md:group-hover:opacity-100 md:group-hover:translate-x-0 ${isInView ? "opacity-100 translate-x-0" : "opacity-0 translate-x-4"}`}>
+            <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </div>
+        </div>
+      </Link>
+    </motion.div>
+  )
+}
+
 export default function ServicesPage() {
   return (
     <main className="bg-[#EAEAEA] min-h-screen">
@@ -120,41 +166,7 @@ export default function ServicesPage() {
       <section className="py-16 md:py-24 px-8 md:px-16 max-w-[1600px] mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {ALL_SERVICES.map((service, index) => (
-            <motion.div
-              key={service.slug}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.6, delay: (index % 3) * 0.1, ease: "easeOut" }}
-            >
-              <Link href={`/services/${service.slug}`} className="group relative block w-full h-[280px] overflow-hidden rounded-sm bg-[#020C1B]">
-                <Image
-                  src={service.image}
-                  alt={service.title}
-                  fill
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                  className="object-cover transition-transform duration-1000 group-hover:scale-110 opacity-60 group-hover:opacity-30"
-                />
-                
-                <div className="absolute inset-0 flex flex-col justify-end p-8">
-                  <h3 className="text-2xl font-black tracking-tight text-white uppercase mb-4 transform transition-transform duration-500 md:group-hover:-translate-y-4">
-                    {service.title}
-                  </h3>
-                  
-                  <div className="overflow-hidden">
-                    <p className="text-gray-300 text-sm font-medium leading-relaxed opacity-100 h-auto md:opacity-0 md:translate-y-8 md:h-0 transition-all duration-500 md:group-hover:opacity-100 md:group-hover:translate-y-0 md:group-hover:h-auto">
-                      {service.description}
-                    </p>
-                  </div>
-                  
-                  <div className="absolute bottom-6 right-6 md:bottom-8 md:right-8 text-white opacity-100 md:opacity-0 transform md:translate-x-4 transition-all duration-500 md:group-hover:opacity-100 md:group-hover:translate-x-0">
-                    <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                    </svg>
-                  </div>
-                </div>
-              </Link>
-            </motion.div>
+            <ServiceCard key={service.slug} service={service} index={index} />
           ))}
         </div>
       </section>

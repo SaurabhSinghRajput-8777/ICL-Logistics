@@ -4,7 +4,7 @@ import * as React from "react"
 import { Navbar } from "@/components/navigation/Navbar"
 import { Footer } from "@/components/footer/Footer"
 import Image from "next/image"
-import { motion } from "framer-motion"
+import { motion, useInView } from "framer-motion"
 
 const ALL_INDUSTRIES = [
   {
@@ -59,6 +59,46 @@ const ALL_INDUSTRIES = [
   }
 ]
 
+function IndustryCard({ industry, index }: { industry: any, index: number }) {
+  const ref = React.useRef(null)
+  const isInView = useInView(ref, { margin: "-49% 0px -49% 0px" })
+
+  return (
+    <motion.div
+      ref={ref}
+      initial={{ opacity: 0, y: 40 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-50px" }}
+      transition={{ duration: 0.7, delay: (index % 3) * 0.15, ease: "easeOut" }}
+      className="group relative block w-full h-[280px] overflow-hidden rounded-sm bg-[#020C1B] cursor-pointer focus:outline-none"
+      tabIndex={0}
+    >
+      <Image
+        src={industry.image}
+        alt={industry.title}
+        fill
+        className={`object-cover transition-all duration-1000 md:scale-100 md:opacity-70 md:group-hover:scale-110 md:group-hover:opacity-40 grayscale-[20%] ${isInView ? "scale-110 opacity-40" : "scale-100 opacity-70"}`}
+      />
+      
+      <div className={`absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent transition-opacity duration-500 md:opacity-100 md:group-hover:opacity-80 ${isInView ? "opacity-80" : "opacity-100"}`}></div>
+      
+      <div className="absolute inset-0 flex flex-col justify-end p-6 md:p-8">
+        <div className={`transform transition-all duration-500 md:translate-y-0 md:group-hover:-translate-y-2 md:group-focus:-translate-y-2 md:group-active:-translate-y-2 ${isInView ? "-translate-y-2" : "translate-y-0"}`}>
+          <h3 className="text-2xl md:text-3xl font-black tracking-tighter text-white uppercase mb-3">
+            {industry.title}
+          </h3>
+          
+          <div className="overflow-hidden">
+            <p className={`text-gray-200 text-sm md:text-base font-medium leading-relaxed transition-all duration-500 md:opacity-0 md:translate-y-8 md:max-h-0 md:group-hover:opacity-100 md:group-hover:translate-y-0 md:group-hover:max-h-[200px] md:group-focus:opacity-100 md:group-focus:translate-y-0 md:group-focus:max-h-[200px] md:group-active:opacity-100 md:group-active:translate-y-0 md:group-active:max-h-[200px] text-justify ${isInView ? "opacity-100 translate-y-0 max-h-[200px]" : "opacity-0 translate-y-8 max-h-0"}`}>
+              {industry.description}
+            </p>
+          </div>
+        </div>
+      </div>
+    </motion.div>
+  )
+}
+
 export default function IndustriesPage() {
   return (
     <main className="bg-[#EAEAEA] min-h-screen">
@@ -98,38 +138,7 @@ export default function IndustriesPage() {
       <section className="py-12 md:py-24 px-8 md:px-16 max-w-[1600px] mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
           {ALL_INDUSTRIES.map((industry, index) => (
-            <motion.div
-              key={industry.title}
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.7, delay: (index % 3) * 0.15, ease: "easeOut" }}
-              className="group relative block w-full h-[280px] overflow-hidden rounded-sm bg-[#020C1B] cursor-pointer focus:outline-none"
-              tabIndex={0}
-            >
-              <Image
-                src={industry.image}
-                alt={industry.title}
-                fill
-                className="object-cover transition-transform duration-1000 group-hover:scale-110 opacity-70 group-hover:opacity-40 grayscale-[20%]"
-              />
-              
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent transition-opacity duration-500 group-hover:opacity-80"></div>
-              
-              <div className="absolute inset-0 flex flex-col justify-end p-6 md:p-8">
-                <div className="transform transition-transform duration-500 group-hover:-translate-y-2 group-focus:-translate-y-2 group-active:-translate-y-2">
-                  <h3 className="text-2xl md:text-3xl font-black tracking-tighter text-white uppercase mb-3">
-                    {industry.title}
-                  </h3>
-                  
-                  <div className="overflow-hidden">
-                    <p className="text-gray-200 text-sm md:text-base font-medium leading-relaxed opacity-0 translate-y-8 h-0 transition-all duration-500 group-hover:opacity-100 group-hover:translate-y-0 group-hover:h-auto group-focus:opacity-100 group-focus:translate-y-0 group-focus:h-auto group-active:opacity-100 group-active:translate-y-0 group-active:h-auto text-justify">
-                      {industry.description}
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </motion.div>
+            <IndustryCard key={industry.title} industry={industry} index={index} />
           ))}
         </div>
       </section>

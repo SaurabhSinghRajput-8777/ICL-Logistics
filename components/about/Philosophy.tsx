@@ -55,8 +55,8 @@ export function Philosophy() {
             className="space-y-6"
           >
             <div className="flex items-center gap-4 pb-2">
-              <div className="h-[2px] w-12 bg-blue-600"></div>
-              <div className="relative h-6 flex items-center w-full max-w-[300px]">
+              <div className="h-[2px] w-12 bg-blue-600 flex-shrink-0"></div>
+              <div className="relative h-10 md:h-6 flex items-center w-full">
                 <AnimatePresence mode="wait">
                   <motion.p
                     key={phraseIndex}
@@ -64,7 +64,7 @@ export function Philosophy() {
                     animate={{ y: 0, opacity: 1 }}
                     exit={{ y: -15, opacity: 0 }}
                     transition={{ duration: 0.4, ease: "easeInOut" }}
-                    className="text-sm tracking-[0.25em] font-bold uppercase text-gray-500 absolute whitespace-nowrap"
+                    className="text-xs md:text-sm tracking-[0.1em] md:tracking-[0.25em] font-bold uppercase text-gray-500 absolute w-full md:whitespace-nowrap leading-snug"
                   >
                     {PHRASES[phraseIndex]}
                   </motion.p>

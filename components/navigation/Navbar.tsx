@@ -124,7 +124,14 @@ export function Navbar() {
           : 'bg-transparent border-transparent'
       }`}>
         {/* LEFT: Logo */}
-        <Link href="/" onClick={() => handleLinkClick("/")} className="flex items-center w-1/3 md:w-1/4 relative z-50">
+        <Link 
+          href="/" 
+          onClick={() => {
+            handleLinkClick("/")
+            window.scrollTo({ top: 0, behavior: "instant" })
+          }} 
+          className="flex items-center w-1/3 md:w-1/4 relative z-50"
+        >
           <Image 
             src="/logos/ICL Logo bg removed.png" 
             alt="IC Logistics" 

@@ -210,7 +210,8 @@ export default function ServiceDetail() {
               
               <div className="mt-8 pt-8 border-t border-gray-800">
                 <p className="text-sm text-gray-500 uppercase tracking-widest mb-2">Or call us directly</p>
-                <p className="text-xl font-bold text-white tracking-wider">+91 11 4100 0000</p>
+                <p className="text-xl font-bold text-white tracking-wider">+ 91 124 2468053</p>
+                <p className="text-xl font-bold text-white tracking-wider">011-22756640</p>
               </div>
             </motion.div>
           </div>
