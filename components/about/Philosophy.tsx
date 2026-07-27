@@ -76,7 +76,7 @@ export function Philosophy() {
               We believe that logistics is more than just moving freight—it is the vital pulse that connects global commerce and empowers human progress.
             </p>
             <p className="text-lg font-medium leading-relaxed text-black/70">
-              At Info, Capital & Logistics, our core philosophy is rooted in uncompromising integrity, relentless innovation, and a deeply personalized approach to every supply chain challenge. We don't just execute shipments; we architect resilient solutions that scale alongside our clients' ambitions.
+              At Info Capital & Logistics, our core philosophy is rooted in uncompromising integrity, relentless innovation, and a deeply personalized approach to every supply chain challenge. We don't just execute shipments; we architect resilient solutions that scale alongside our clients' ambitions.
             </p>
             <p className="text-lg font-medium leading-relaxed text-black/70">
               By merging asset-led infrastructure with cutting-edge technology and human expertise, we transform complexity into seamless momentum.
@@ -95,7 +95,7 @@ export function Philosophy() {
           >
             <Image
               src="/Assets/Home Page/Philosophy.jpg"
-              alt="Info, Capital & Logistics Operations"
+              alt="Info Capital & Logistics Operations"
               fill
               className="object-cover object-center grayscale-[30%]"
               unoptimized

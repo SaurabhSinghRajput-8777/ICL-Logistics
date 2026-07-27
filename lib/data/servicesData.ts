@@ -248,7 +248,7 @@ export const servicesData: Record<string, ServiceData> = {
     sections: [
       {
         paragraphs: [
-          "Strategic warehousing and distribution are critical components of a modern, resilient supply chain. At Info, Capital & Logistics, we provide state-of-the-art facilities engineered to protect your inventory, streamline order fulfillment, and accelerate delivery timelines across regional and global markets.",
+          "Strategic warehousing and distribution are critical components of a modern, resilient supply chain. At Info Capital & Logistics, we provide state-of-the-art facilities engineered to protect your inventory, streamline order fulfillment, and accelerate delivery timelines across regional and global markets.",
           "Our integrated approach ensures that from the moment your goods arrive at our docks to the final mile of delivery, every step is optimized for efficiency and full visibility."
         ]
       },

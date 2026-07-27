@@ -15,7 +15,7 @@ export default function ContactPage() {
       <section className="relative w-full h-[50vh] flex items-center justify-center overflow-hidden bg-[#020C1B]">
         <Image
           src="/Assets/banner-getaquote.jpg"
-          alt="Contact Info, Capital & Logistics"
+          alt="Contact Info Capital & Logistics"
           fill
           className="object-cover opacity-30 grayscale-[50%]"
           priority

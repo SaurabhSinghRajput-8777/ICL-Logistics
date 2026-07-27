@@ -188,7 +188,7 @@ export default function AboutPage() {
             </h2>
             <div className="w-16 h-1 bg-blue-600 mb-8"></div>
             <p className="text-lg md:text-xl text-gray-700 leading-relaxed font-medium mb-6">
-              Info, Capital & Logistics is India's foremost global logistics and supply chain partner, delivering excellence across industries, through an integration of empowered people, processes and technology.
+              Info Capital & Logistics is India's foremost global logistics and supply chain partner, delivering excellence across industries, through an integration of empowered people, processes and technology.
             </p>
             <p className="text-gray-600 leading-relaxed">
               At ICL, we enable our client's businesses by aligning the strategic and the operational perspectives. We understand that global supply chain management involves controlling a series of complex tasks performed by persons of different nationalities and cultures.
