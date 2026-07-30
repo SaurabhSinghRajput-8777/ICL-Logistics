@@ -32,7 +32,7 @@ export function About() {
             className="max-w-xl space-y-6"
           >
             <p className="text-xl md:text-2xl font-extrabold leading-snug text-black tracking-tight">
-              Established in Gurgaon, Info Capital & Logistics is India's foremost global logistics and supply chain partner.
+              Info Capital & Logistics is India's foremost global logistics and supply chain partner.
             </p>
             <p className="text-lg font-medium leading-relaxed text-black/70">
               We deliver excellence across industries through an integration of empowered people, processes, and technology. At ICL, we enable our client's businesses by aligning the strategic and the operational perspectives.

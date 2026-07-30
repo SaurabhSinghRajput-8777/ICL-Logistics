@@ -12,7 +12,7 @@ export function Footer() {
         <div className="flex flex-col">
           <h4 className="text-lg tracking-widest font-bold uppercase mb-6">About Us</h4>
           <p className="text-sm text-gray-400 font-medium leading-relaxed mb-8 max-w-sm">
-            Established in Gurgaon, Info Capital & Logistics is India's foremost global logistics and supply chain partner, delivering excellence across industries, through an integration of empowered people, processes and technology.
+            Info Capital & Logistics is India's foremost global logistics and supply chain partner, delivering excellence across industries, through an integration of empowered people, processes and technology.
           </p>
           <div className="flex items-center gap-4 text-gray-400">
             <Link href="#" className="hover:text-white transition-colors p-2 bg-white/5 rounded-full hover:bg-white/10">
