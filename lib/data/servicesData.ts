@@ -74,7 +74,9 @@ export const servicesData: Record<string, ServiceData> = {
       {
         paragraphs: [
           "Our integrated overland haulage network provides the essential backbone for a resilient domestic and regional supply chain. We deliver cost-effective, secure, and timely land transport solutions that meet the precise demands of your enterprise.",
-          "• Extensive reach across key economic corridors\n• Seamless integration with port and warehouse infrastructure\n• Reduced operational risks through centralized transport management",
+          "• Extensive reach across key economic corridors",
+          "• Seamless integration with port and warehouse infrastructure",
+          "• Reduced operational risks through centralized transport management",
           "By combining our owned fleet capabilities with advanced routing, we ensure your goods move efficiently from origin to destination."
         ]
       },
@@ -237,7 +239,9 @@ export const servicesData: Record<string, ServiceData> = {
         heading: "Strategic Global Orchestration",
         paragraphs: [
           "Our strategic global network guarantees absolute control over origin and destination points, protecting your business interests while optimizing freight economies.",
-          "• Complete supply chain confidentiality\n• Optimized global routing and cost management\n• Flawless international documentation",
+          "• Complete supply chain confidentiality",
+          "• Optimized global routing and cost management",
+          "• Flawless international documentation",
           "Get a customized shipping strategy for your complex global trading requirements."
         ]
       }
@@ -260,7 +264,9 @@ export const servicesData: Record<string, ServiceData> = {
         heading: "Dynamic Inventory Control",
         paragraphs: [
           "Modern commerce demands adaptable storage and fulfillment solutions.",
-          "• Complete Visibility: Advanced systems provide real-time insights into your inventory lifecycle.\n• Scalable Operations: Flexible footprint solutions that adapt instantly to your changing business needs.\n• Integrated Fulfillment: Precision pick-and-pack, kitting, and quality control that reduce handling and accelerate time-to-market.",
+          "• Complete Visibility: Advanced systems provide real-time insights into your inventory lifecycle.",
+          "• Scalable Operations: Flexible footprint solutions that adapt instantly to your changing business needs.",
+          "• Integrated Fulfillment: Precision pick-and-pack, kitting, and quality control that reduce handling and accelerate time-to-market.",
           "Speak with our logistics specialists to optimize your distribution network."
         ]
       }
@@ -283,7 +289,9 @@ export const servicesData: Record<string, ServiceData> = {
         heading: "Proactive Compliance Management",
         paragraphs: [
           "A single regulatory misstep can halt your supply chain. We ensure complete compliance across all borders.",
-          "• Precise Documentation: Meticulous preparation adhering to the latest international trade agreements.\n• Strategic Duty Optimization: Proactive identification of tariff classifications and exemptions to reduce your landed costs.\n• Accelerated Processing: Leveraging direct digital interfaces with customs authorities to pre-clear shipments in transit.",
+          "• Precise Documentation: Meticulous preparation adhering to the latest international trade agreements.",
+          "• Strategic Duty Optimization: Proactive identification of tariff classifications and exemptions to reduce your landed costs.",
+          "• Accelerated Processing: Leveraging direct digital interfaces with customs authorities to pre-clear shipments in transit.",
           "Build a resilient supply chain with our expert customs clearance services."
         ]
       }
