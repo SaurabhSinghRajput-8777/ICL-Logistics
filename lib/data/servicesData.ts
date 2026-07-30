@@ -20,27 +20,23 @@ export const servicesData: Record<string, ServiceData> = {
     sections: [
       {
         paragraphs: [
-          "Air freight parcel delivery is the transfer and shipment of goods via an air carrier, which may be charter or commercial. Such shipments travel out of commercial and passenger aviation gateways to anywhere planes can fly and land."
+          "When speed is critical, our air freight solutions ensure your cargo reaches global destinations with precision, security, and complete shipment visibility.",
+          "Our express air solutions provide the predictability needed for time-sensitive global supply chains. We minimize transit times and ensure strict security protocols, enabling you to participate in international trade with confidence and agility."
         ]
       },
       {
-        heading: "Types of Air Freight Services",
+        heading: "Dedicated Capacity for Critical Shipments",
         paragraphs: [
-          "When shipping via air, there are generally two main classifications for cargo consolidation:",
-          "• FCL (Full Container Load): In air freight, this refers to booking dedicated space or an entire Unit Load Device (ULD) for your exclusive use. This ensures maximum security, faster transit, and uninterrupted handling for high-volume or sensitive shipments.",
-          "• LCL (Less than Container Load): This is standard air consolidation where your goods share space in an aircraft with cargo from other shippers. It is the most cost-effective solution for smaller shipments that still require the speed and reliability of air transit."
+          "We offer flexible consolidation models tailored to your business needs:",
+          "• Dedicated Capacity (FCL): Secure exclusive space for high-volume or sensitive shipments, ensuring maximum security, faster transit, and uninterrupted handling.",
+          "• Flexible Consolidation (LCL): Optimize logistics costs for smaller shipments without compromising the speed and reliability of air transit."
         ]
       },
       {
-        heading: "The Advantages of Air Freight Shipping",
+        heading: "Global Reach & Reliability",
         paragraphs: [
-          "The express shipping options of air freight make it a valuable option for coordinating time sensitive shipments to almost anywhere in the world. This can be particularly advantageous for smaller and mid-sized companies as it allows them to participate in international trade in an expeditious and effective manner. Shipping by air also offers the advantage of a high level of security as airport controls over cargo are tightly managed."
-        ]
-      },
-      {
-        heading: "The Expansion of Air Freight Shipping",
-        paragraphs: [
-          "Used in conjunction with other forms of shipping, like marine, rail and ground, air freight became widely utilized as one of the central delivery options in importing and exporting at the beginning of the Twentieth Century. Growing exponentially as an industry during the expansion of trade networks and markets in the last 40 years, air freight is now regarded as an efficient means to ship nationally and internationally."
+          "Integrated seamlessly with our marine, rail, and ground networks, our air logistics deliver end-to-end efficiency. We provide the infrastructure and expertise required to navigate complex global markets.",
+          "Let's streamline your logistics and build a resilient supply chain tailored to your business needs."
         ]
       }
     ]
@@ -54,16 +50,16 @@ export const servicesData: Record<string, ServiceData> = {
     sections: [
       {
         paragraphs: [
-          "Ocean freight is the logistics of exporting and importing cargo by shipping lines.",
-          "Goods are packed in shipping containers, the freight forwarder books the space or container with the ship agent, cargo is trucked to the shipping line at the port of origin and shipped overseas to the importer at the port of destination. The itinerary can be port-to-port or can include truck pick up and or delivery, door-to-port, port-to-door and door-to-door."
+          "For high-volume global trade, our ocean freight solutions offer scalable, secure, and cost-optimized transit for your most vital cargo. We manage the complexities of international shipping so you can focus on driving your business forward.",
+          "We provide reliable maritime transport tailored to the scale of your enterprise. Whether you require dedicated container capacity or cost-efficient consolidation, our global network ensures your supply chain remains uninterrupted."
         ]
       },
       {
-        heading: "Ocean freight versus air freight",
+        heading: "Optimized Logistics and Predictable Timelines",
         paragraphs: [
-          "Airfreight is much faster, but more expensive than ocean freight. The size of the cargo will determine the feasibility of airfreight versus ocean freight.",
-          "Some cargo is restricted from airfreight so it must be shipped by ocean freight. Perishable cargo may have to travel by air to keep from spoiling during the shipment.",
-          "In ocean freight, incoterms - standardized shipping term sheets - determine the shipper and consignee’s contractual obligations and financial responsibilities. Those terms provide guidelines as to which party, between the importer and the exporter, is responsible for the shipping arrangements and assign the liability for each step of of the itinerary, whether it is door-to-door, port-to-port, or door-to-port."
+          "Navigating international trade compliance can be complex. Our experts manage all standardized shipping obligations, mitigating risks and ensuring seamless port-to-port and door-to-door delivery.",
+          "We align our maritime schedules with your operational requirements, delivering transparency and predictability across every nautical mile.",
+          "Speak with our logistics specialists today to get a customized shipping strategy."
         ]
       }
     ]
@@ -77,17 +73,17 @@ export const servicesData: Record<string, ServiceData> = {
     sections: [
       {
         paragraphs: [
-          "With a focus on developing its asset led business with integrated logistics infrastructure, including overland haulage, ICL has invested in its own fleet of trucks. This truck fleet:",
-          "• Extends our services to remote regions in India\n• Allows for efficient and timely delivery\n• Saves on additional third party costs such as insurance and storage",
-          "Road connectivity is a vital part of ICL's integrated supply chain services and logistics solutions. With international expertise in analysis and management of the transport supply chain and reach across India, we deliver cost-effective solutions that meet business transport requirements."
+          "Our integrated overland haulage network provides the essential backbone for a resilient domestic and regional supply chain. We deliver cost-effective, secure, and timely land transport solutions that meet the precise demands of your enterprise.",
+          "• Extensive reach across key economic corridors\n• Seamless integration with port and warehouse infrastructure\n• Reduced operational risks through centralized transport management",
+          "By combining our owned fleet capabilities with advanced routing, we ensure your goods move efficiently from origin to destination."
         ]
       },
       {
-        heading: "Rail",
+        heading: "Strategic Rail Connectivity",
         paragraphs: [
-          "ICL leverages India's well established rail network - the 5th largest in the world - to optimize the overland transport flow of goods. Our integrated supply chain strategy is to build complimentary railway services linking key road and port corridors.",
-          "Rail cargo haulage service by ICL currently consists of hiring rakes and handling dedicated wagon loads. Keeping with our asset ownership strategy, however, ICL shall invest in dedicated rail cargo terminals and have ownership rakes along with the Indian Railways. This will allow us to optimize savings and streamline delivery.",
-          "Our overland services are fully integrated with other services such as supply chain consultancy, sea freight, air freight, and warehousing. With a unique balance of service, cost and reach across India, ICL is the preferred road and rail logistical partner for leading multinational parties."
+          "Leveraging established rail corridors, we optimize the overland flow of high-volume goods. Our dedicated rake handling and strategic terminal access reduce transit costs and improve supply chain sustainability.",
+          "Our rail and road services are fully integrated with our broader sea, air, and warehousing solutions, providing a single point of control for your entire logistics operation.",
+          "Build a resilient supply chain with us and optimize your overland transport strategy."
         ]
       }
     ]
@@ -101,14 +97,15 @@ export const servicesData: Record<string, ServiceData> = {
     sections: [
       {
         paragraphs: [
-          "If our customers receive cargo from multiple suppliers, we can consolidate their goods by our consolidation services. Consolidation services organising their supply chain in a leaner and more efficient way."
+          "Streamline your global sourcing with our advanced buyer's consolidation services. We centralize goods from multiple suppliers into highly efficient single shipments, reducing transit complexity and optimizing your logistics spend."
         ]
       },
       {
-        heading: "Optimised utilisation through consolidation",
+        heading: "Lean Operations Through Strategic Consolidation",
         paragraphs: [
-          "We optimise the utilisation of containers as part of our consolidation services. Dedicated containers are packed and sealed for final delivery at the customer's premises or straight to the end users with our Distribution Centre ByPass Programme.",
-          "With our buyer's consolidation services, you will have reliability, less cargo handling and fewer units to handle at your end destination. Buyer's consolidation services give you reduced costs and environmental savings and offer full transparency in a more simplified manner compared to multiple LCL shipments."
+          "We maximize container utilization to ensure your cargo moves intelligently. Dedicated shipments are sealed and tracked until final delivery, bypassing unnecessary distribution centers and accelerating time-to-market.",
+          "Experience fewer handling points, reduced operational risks, and complete transparency across your supply chain.",
+          "Let's streamline your logistics with a tailored consolidation strategy."
         ]
       }
     ]
@@ -122,13 +119,11 @@ export const servicesData: Record<string, ServiceData> = {
     sections: [
       {
         paragraphs: [
-          "Getting the best transit time routing is not the same as getting the best total shipping cost.",
-          "To obtain the best routing is not the same as getting the best total shipping cost. Using a combination of different transport carriers is sometimes better to achieve the best total shipping cost for door to door movements. However, it requires more logistics coordination and hands-on involvement. Using a single transport carrier to provide a door to door movement, may achieve the best routing. It requires less logistics coordination and paperwork.",
-          "Intermodal is defined as the movement of cargo from origin to destination by several modes of transport where each of these modes have a different transport carrier responsible, each with its own independent contract. Multiple carriers during a single journey. Each leg of the shipment is be handled by a separate transport carrier. The Shipper will have several contracts, one with each transport carrier to handle their specific leg of the shipment.",
-          "Multimodal is defined as the movement of cargo from origin to destination by several modes of transport where each of these modes have a different transport carrier responsible, However under a single contract or bill of lading. Single carrier during a single journey. The same transport carrier is responsible for moving the shipment in all legs, in all modes. In simple terms, Multimodal is using various modes of transport but with one transport bill of lading.",
-          "The differentiation between multimodal and intermodal lies in the contract/ bill of lading and transport carrier responsibility / liability of the movement.",
-          "According to DHL, \"The advantage of both Intermodal and Multimodal Transport is given by the most efficient combination of multiple transport modes, optimizing lead times, reducing inventory costs and keeping the level of freight costs under control. This combination results in increased environmental sustainability, reducing the transportation carbon footprint\".",
-          "Advantages of Multimodal transportation are associated with: a) Shipment tracking efficiency able to monitor with one transport carrier from door to door delivery; b) access to remote parts of the world with responsibility and liability of the movement with one transport carrier; c) efficiency in delivery time; and d) minimization of logistics coordination expenses of a shipper."
+          "Achieving optimal supply chain efficiency requires more than just moving cargo from point A to point B. Our intermodal and multimodal solutions intelligently combine transport methods to balance speed, cost, and reliability across your entire logistics network.",
+          "We engineer customized routing strategies that minimize handling and accelerate delivery. Whether navigating complex regional infrastructures or managing global shipments, our unified approach removes logistical friction.",
+          "By managing the entire journey under a single point of contact, we eliminate the administrative burden of coordinating multiple carriers, ensuring clear liability and unbroken shipment visibility.",
+          "Optimize your lead times, control freight costs, and reduce your carbon footprint with our integrated transport solutions.",
+          "Speak with our logistics specialists to design a multimodal strategy that scales with your enterprise."
         ]
       }
     ]
@@ -141,8 +136,9 @@ export const servicesData: Record<string, ServiceData> = {
     sections: [
       {
         paragraphs: [
-          "A trade fair (trade show, trade exhibition, or expo) is an exhibition organized so that companies in a specific industry can showcase and demonstrate their latest products and services, meet with industry partners and customers, study activities of rivals, and examine recent market trends and opportunities. In contrast to consumer fairs, only some trade fairs are open to the public, while others can only be attended by company representatives (members of the trade, e.g. professionals) and members of the press, therefore trade shows are classified as either \"public\" or \"trade only\".",
-          "A few fairs are hybrids of the two; one example is the Frankfurt Book Fair, which is trade only for its first three days and open to the general public on its final two days. They are held on a continuing basis in virtually all markets and normally attract companies from around the globe. For example, in the U.S., there are currently over 10,000 trade shows held every year, and several online directories have been established to help organizers, attendees, and marketers identify appropriate events."
+          "Executing a successful global event requires flawless logistics. We provide specialized transport and handling solutions for trade fairs and exhibitions, ensuring your high-value assets arrive on time and in pristine condition.",
+          "From temporary export documentation to on-site handling and return shipping, our dedicated events team manages the critical path. We eliminate logistical uncertainties so your team can focus entirely on showcasing your brand.",
+          "Get a customized shipping strategy for your next international exhibition and experience uncompromising reliability."
         ]
       }
     ]
@@ -155,8 +151,9 @@ export const servicesData: Record<string, ServiceData> = {
     sections: [
       {
         paragraphs: [
-          "ICL is one of the famous Transport Company in Delhi/NCR. We are ISO certified and have a reputation of reliability in transportation of goods and parcels locally and nationally due to our professional approach, competitive pricing and large network.",
-          "We take guarantee of goods during transportation. Our services are cost effective and the goods are delivered within the specified time frame. Our professional members as a team are dedicated to their work and give their best services. Our well established global networking and service support provide us a strong and secure base for meeting both standard and customized logistic needs."
+          "A robust transportation strategy is the foundation of a competitive enterprise. Our transportation management solutions deliver the capacity, visibility, and control necessary to optimize your distribution network.",
+          "We combine industry best practices with an extensive carrier network to ensure your shipments are delivered securely and precisely on schedule. Our experienced professionals engineer tailored transport solutions that adapt to your evolving business needs.",
+          "Let's streamline your logistics and drive operational excellence across your transport network."
         ]
       }
     ]
@@ -169,17 +166,18 @@ export const servicesData: Record<string, ServiceData> = {
     contentImage: "/Assets/Services/Subsections/lead logistics provider/s-llp.png",
     sections: [
       {
-        heading: "Managing your entire supply chain to meet changing business and customer needs",
+        heading: "Enterprise-Grade Supply Chain Orchestration",
         paragraphs: [
-          "A lead logistics provider (LLP), also referred to as a 4th-party logistics provider (4PL), can direct every aspect of your supply chain including managing other 3PLs, overseeing transportation management, supervising warehouse operations or operating any other portion of your supply chain. An LLP becomes your partner in streamlining the processes and of moving parts and products, and creating a lean, cost-effective operation.",
-          "An LLP (or 4PL) acts as your primary supply chain management provider. They will define processes and manage the acquisition and integration of logistics services, either through their own organization or via subcontractors. An LLP oversees every detail on your behalf."
+          "Transform your supply chain into a strategic advantage. As your Lead Logistics Provider (LLP), we architect, optimize, and manage your entire logistics ecosystem, delivering end-to-end efficiency and complete operational visibility.",
+          "We act as your central control tower, seamlessly integrating transportation, warehousing, and third-party services. By aligning logistics performance directly with your business goals, we drive continuous improvement and cost optimization."
         ]
       },
       {
-        heading: "Our Expertise as a Lead Logistics Provider",
+        heading: "Strategic Operational Leadership",
         paragraphs: [
-          "As a lead logistics provider for businesses around the world, ICL finds new and improved ways to coordinate all aspects of supply chain service on a day-to-day basis.",
-          "Every business has its strong points. Since ours happens to be warehousing and transportation management, or in other words, freight management, you can focus on perfecting and maintaining your core business."
+          "Leveraging our global network and deep industry expertise, we proactively manage risks and adapt to market shifts, ensuring your supply chain remains agile and resilient.",
+          "Focus on your core business while our dedicated professionals orchestrate a lean, high-performing logistics network.",
+          "Let's build a resilient supply chain together."
         ]
       }
     ]
@@ -192,7 +190,9 @@ export const servicesData: Record<string, ServiceData> = {
     sections: [
       {
         paragraphs: [
-          "Bringing together the logistics prowess of ICL and the passion of our staff, Aid & Relief Services is dedicated to providing professional logistics services to the International Aid, Humanitarian and Development sector. Working with a number of high profile agencies, International Humanitarian Agencies, Non Governmental Organizations (NGO’s) and suppliers to the Humanitarian arena, ICL is recognized as a leading provider of professional logistics services to the sector."
+          "When humanitarian crises demand immediate action, rapid and reliable logistics are critical. We provide specialized, mission-critical transport solutions for NGOs, international agencies, and relief organizations operating in challenging environments.",
+          "Our dedicated aid logistics team navigates complex geopolitical landscapes to ensure life-saving supplies reach their destinations safely and without delay. Trust our operational excellence to support your humanitarian missions.",
+          "Speak with our logistics specialists to establish a robust framework for your relief operations."
         ]
       }
     ]
@@ -206,16 +206,16 @@ export const servicesData: Record<string, ServiceData> = {
     sections: [
       {
         paragraphs: [
-          "Customs brokerage firms facilitate the shipment and delivery of goods across geographical borders for individuals and organizations.",
-          "The general public is often unaware of the sheer magnitude of goods and raw materials that cross these international borders every single day and what is involved in clearing these goods through customs in different countries."
+          "Seamless border crossings are vital to maintaining supply chain momentum. Our customs brokerage experts proactively manage global trade compliance, ensuring your international shipments clear regulatory hurdles with absolute precision.",
+          "We transform complex regulatory landscapes into a competitive advantage, eliminating border delays and minimizing operational friction for your enterprise."
         ]
       },
       {
-        heading: "Customs Brokerage Expedites International Trade",
+        heading: "Ensuring Global Compliance and Speed",
         paragraphs: [
-          "Each country operates under a different set of rules and regulations regarding the transfer of goods entering or leaving their borders. Customs regulations and laws concerning import and export of goods are constantly changing all over the world, sometimes even on a daily basis.",
-          "A customs brokerage firm is responsible for knowing all of these rules and regulations and ensuring that they are followed, in order to streamline the process of shipping goods as much as possible for the individual or organization. In effect, customs brokers alleviate the stress of dealing with customs officials and learning shipping regulations so that their clients can spend more time on what they are good at – managing their core business.",
-          "Customs brokers serve in effect as translators, communicating with agencies and government throughout the shipping process, to ensure that all of the proper procedures have been followed."
+          "International trade regulations are dynamic and stringent. Our dedicated professionals act as your strategic advisors, ensuring strict adherence to evolving tariffs, laws, and security protocols.",
+          "We manage all agency communications and documentation on your behalf, mitigating the risk of audits or holds. Protect your supply chain and accelerate your global trade.",
+          "Let's streamline your logistics with our expert customs brokerage solutions."
         ]
       }
     ]
@@ -229,12 +229,16 @@ export const servicesData: Record<string, ServiceData> = {
     sections: [
       {
         paragraphs: [
-          "ICL has pioneered the Cross Trade concept in India and today has emerged as a full fledged Group dealing with cross trade enquiries and processing \"round the world\" cross trade shipments. To be able to offer its customers definite solutions, it has created a highly credible network of agents at various strategic locations across the globe.",
-          "Today it‘s overseas co-ordination department is responsible for this function and it takes a lot of initiative to co-ordinate shipments, supervise connecting movements, collecting goods etc.",
-          "ICL offers a geographically elaborate cross-trade. We provide cross-trading at competitive rates, flawless Documentation, infallible transportation and spot-on delivery for shipments. At all times, we do our best to work in the best interest of our customers.",
-          "Our Cross Trade offerings cover a wide geographical region. We offer very innovative Cross Trading services to our customers:",
-          "• Proper documentation.\n• Economical freight.\n• Ensuring to protect the interest of customers.",
-          "Complete coordination between the origin, destination and Cross Trading points."
+          "Managing shipments between foreign markets requires exceptional coordination and trust. Our cross-country trade solutions provide seamless, round-the-world logistics, orchestrating complex movements without the cargo ever entering your home country.",
+          "We deliver flawless documentation, strict confidentiality, and precise transportation, ensuring your global transactions are executed effortlessly."
+        ]
+      },
+      {
+        heading: "Strategic Global Orchestration",
+        paragraphs: [
+          "Our strategic global network guarantees absolute control over origin and destination points, protecting your business interests while optimizing freight economies.",
+          "• Complete supply chain confidentiality\n• Optimized global routing and cost management\n• Flawless international documentation",
+          "Get a customized shipping strategy for your complex global trading requirements."
         ]
       }
     ]
@@ -248,17 +252,16 @@ export const servicesData: Record<string, ServiceData> = {
     sections: [
       {
         paragraphs: [
-          "Strategic warehousing and distribution are critical components of a modern, resilient supply chain. At Info Capital & Logistics, we provide state-of-the-art facilities engineered to protect your inventory, streamline order fulfillment, and accelerate delivery timelines across regional and global markets.",
-          "Our integrated approach ensures that from the moment your goods arrive at our docks to the final mile of delivery, every step is optimized for efficiency and full visibility."
+          "Strategic warehousing and distribution are critical to a resilient supply chain. We provide state-of-the-art facilities engineered to secure your inventory, streamline order fulfillment, and accelerate global market delivery.",
+          "From inbound receipt to the final mile, every operational step is optimized for maximum efficiency and total inventory visibility."
         ]
       },
       {
-        heading: "Advanced Inventory Management",
+        heading: "Dynamic Inventory Control",
         paragraphs: [
-          "Modern commerce moves at lightning speed, requiring dynamic storage solutions.",
-          "• Real-Time Tracking: Utilizing advanced Warehouse Management Systems (WMS), we provide 24/7 visibility into your stock levels and movement.",
-          "• Scalable Space: Whether you need short-term seasonal overflow or long-term dedicated space, our facilities scale to meet your exact footprint requirements.",
-          "• Value-Added Services: We offer comprehensive pick-and-pack, kitting, labeling, and quality control inspections directly on-site to reduce handling times."
+          "Modern commerce demands adaptable storage and fulfillment solutions.",
+          "• Complete Visibility: Advanced systems provide real-time insights into your inventory lifecycle.\n• Scalable Operations: Flexible footprint solutions that adapt instantly to your changing business needs.\n• Integrated Fulfillment: Precision pick-and-pack, kitting, and quality control that reduce handling and accelerate time-to-market.",
+          "Speak with our logistics specialists to optimize your distribution network."
         ]
       }
     ]
@@ -272,17 +275,16 @@ export const servicesData: Record<string, ServiceData> = {
     sections: [
       {
         paragraphs: [
-          "Navigating the complexities of international trade regulations requires deep expertise and precision. Our dedicated customs clearance division acts as your strategic partner, ensuring that your cargo crosses borders smoothly, legally, and without unnecessary delays.",
-          "We handle the bureaucracy so you can focus on your core business, mitigating the risks of fines, border holds, and compliance audits."
+          "Navigating international trade regulations requires deep expertise and unyielding precision. Our customs clearance division serves as your strategic partner, ensuring cargo crosses borders legally, swiftly, and without costly interruptions.",
+          "We manage the entire regulatory burden, actively mitigating the risks of border holds and compliance penalties so you can focus on growth."
         ]
       },
       {
-        heading: "Expertise You Can Trust",
+        heading: "Proactive Compliance Management",
         paragraphs: [
-          "Global trade laws evolve rapidly, and a single error can halt a critical shipment.",
-          "• Documentation & Compliance: We meticulously prepare all necessary import/export documentation, ensuring strict adherence to the latest tariff codes and trade agreements.",
-          "• Duty & Tax Optimization: Our experts analyze your supply chain to identify opportunities for duty drawbacks, exemptions, and strategic tariff classifications.",
-          "• 24/7 Processing: By leveraging direct electronic data interfaces (EDI) with national customs authorities, we pre-clear shipments while they are still in transit, ensuring rapid release upon arrival."
+          "A single regulatory misstep can halt your supply chain. We ensure complete compliance across all borders.",
+          "• Precise Documentation: Meticulous preparation adhering to the latest international trade agreements.\n• Strategic Duty Optimization: Proactive identification of tariff classifications and exemptions to reduce your landed costs.\n• Accelerated Processing: Leveraging direct digital interfaces with customs authorities to pre-clear shipments in transit.",
+          "Build a resilient supply chain with our expert customs clearance services."
         ]
       }
     ]
