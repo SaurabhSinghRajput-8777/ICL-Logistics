@@ -73,7 +73,7 @@ export const servicesData: Record<string, ServiceData> = {
     sections: [
       {
         paragraphs: [
-          "Our integrated overland haulage network provides the essential backbone for a resilient domestic and regional supply chain. We deliver cost-effective, secure, and timely land transport solutions that meet the precise demands of your enterprise.",
+          "Our integrated overland haulage network forms the critical artery for your end-to-end ground operations. We engineer secure, highly efficient, and scalable land transport solutions designed to accelerate your supply chain and drive operational excellence.",
           "• Extensive reach across key economic corridors",
           "• Seamless integration with port and warehouse infrastructure",
           "• Reduced operational risks through centralized transport management",
