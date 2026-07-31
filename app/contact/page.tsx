@@ -1,12 +1,51 @@
 "use client"
 
 import * as React from "react"
+import { useState } from "react"
 import { Navbar } from "@/components/navigation/Navbar"
 import { Footer } from "@/components/footer/Footer"
 import Image from "next/image"
 import { motion } from "framer-motion"
 
 export default function ContactPage() {
+  const [isSubmitting, setIsSubmitting] = useState(false)
+  const [submitStatus, setSubmitStatus] = useState<'idle' | 'success' | 'error'>('idle')
+
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    setIsSubmitting(true);
+    setSubmitStatus('idle');
+
+    const formData = new FormData(e.currentTarget);
+    const data = {
+      firstName: formData.get('firstName'),
+      lastName: formData.get('lastName'),
+      email: formData.get('email'),
+      phone: formData.get('phone'),
+      companyName: formData.get('companyName'),
+      serviceRequired: formData.get('serviceRequired'),
+      message: formData.get('message'),
+    };
+
+    try {
+      const response = await fetch('/api/quote', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+      });
+
+      if (response.ok) {
+        setSubmitStatus('success');
+        (e.target as HTMLFormElement).reset();
+      } else {
+        setSubmitStatus('error');
+      }
+    } catch (error) {
+      setSubmitStatus('error');
+    } finally {
+      setIsSubmitting(false);
+    }
+  }
   return (
     <main className="bg-[#EAEAEA] min-h-screen">
       <Navbar />
@@ -86,37 +125,48 @@ export default function ContactPage() {
               <h2 className="text-3xl font-black tracking-tighter uppercase text-[#020C1B] mb-2">Request Pricing</h2>
               <p className="text-sm font-bold tracking-[0.2em] uppercase text-gray-500 mb-8">Or call us: 7838590862</p>
               
-              <form className="space-y-6">
+              {submitStatus === 'success' ? (
+                <div className="flex flex-col items-center justify-center py-12 text-center">
+                  <div className="w-20 h-20 bg-[#0A192F]/10 rounded-full flex items-center justify-center mb-6">
+                    <svg className="w-10 h-10 text-[#0A192F]" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                  </div>
+                  <h3 className="text-3xl font-black tracking-tight uppercase text-[#020C1B] mb-4">Request Submitted</h3>
+                  <p className="text-gray-600 font-medium text-lg max-w-sm">Thank you for reaching out. Our team will get back to you shortly with your customized quote.</p>
+                </div>
+              ) : (
+                <form className="space-y-6" onSubmit={handleSubmit}>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
                     <label className="text-sm font-bold uppercase tracking-wider text-gray-500">First Name</label>
-                    <input type="text" className="w-full bg-gray-50 border-b-2 border-gray-200 px-4 py-3 focus:outline-none focus:border-[#020C1B] transition-colors" placeholder="Rahul" required />
+                    <input name="firstName" type="text" className="w-full bg-gray-50 border-b-2 border-gray-200 px-4 py-3 focus:outline-none focus:border-[#020C1B] transition-colors" placeholder="Rahul" required />
                   </div>
                   <div className="space-y-2">
                     <label className="text-sm font-bold uppercase tracking-wider text-gray-500">Last Name</label>
-                    <input type="text" className="w-full bg-gray-50 border-b-2 border-gray-200 px-4 py-3 focus:outline-none focus:border-[#020C1B] transition-colors" placeholder="Sharma" required />
+                    <input name="lastName" type="text" className="w-full bg-gray-50 border-b-2 border-gray-200 px-4 py-3 focus:outline-none focus:border-[#020C1B] transition-colors" placeholder="Sharma" required />
                   </div>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
                     <label className="text-sm font-bold uppercase tracking-wider text-gray-500">Email Address</label>
-                    <input type="email" className="w-full bg-gray-50 border-b-2 border-gray-200 px-4 py-3 focus:outline-none focus:border-[#020C1B] transition-colors" placeholder="rahul@company.in" required />
+                    <input name="email" type="email" className="w-full bg-gray-50 border-b-2 border-gray-200 px-4 py-3 focus:outline-none focus:border-[#020C1B] transition-colors" placeholder="rahul@company.in" required />
                   </div>
                   <div className="space-y-2">
                     <label className="text-sm font-bold uppercase tracking-wider text-gray-500">Phone Number</label>
-                    <input type="tel" className="w-full bg-gray-50 border-b-2 border-gray-200 px-4 py-3 focus:outline-none focus:border-[#020C1B] transition-colors" placeholder="+91 98765 XXXXX" />
+                    <input name="phone" type="tel" className="w-full bg-gray-50 border-b-2 border-gray-200 px-4 py-3 focus:outline-none focus:border-[#020C1B] transition-colors" placeholder="+91 98765 XXXXX" />
                   </div>
                 </div>
 
                 <div className="space-y-2">
                   <label className="text-sm font-bold uppercase tracking-wider text-gray-500">Company Name</label>
-                  <input type="text" className="w-full bg-gray-50 border-b-2 border-gray-200 px-4 py-3 focus:outline-none focus:border-[#020C1B] transition-colors" placeholder="Bharat Logistics Pvt. Ltd." required />
+                  <input name="companyName" type="text" className="w-full bg-gray-50 border-b-2 border-gray-200 px-4 py-3 focus:outline-none focus:border-[#020C1B] transition-colors" placeholder="Bharat Logistics Pvt. Ltd." required />
                 </div>
 
                 <div className="space-y-2">
                   <label className="text-sm font-bold uppercase tracking-wider text-gray-500">Service Required</label>
-                  <select className="w-full bg-gray-50 border-b-2 border-gray-200 px-4 py-3 focus:outline-none focus:border-[#020C1B] transition-colors text-gray-700">
+                  <select name="serviceRequired" className="w-full bg-gray-50 border-b-2 border-gray-200 px-4 py-3 focus:outline-none focus:border-[#020C1B] transition-colors text-gray-700">
                     <option value="">Select a service...</option>
                     <option value="air-freight">Air Freight</option>
                     <option value="ocean-freight">Ocean Freight</option>
@@ -128,13 +178,27 @@ export default function ContactPage() {
 
                 <div className="space-y-2">
                   <label className="text-sm font-bold uppercase tracking-wider text-gray-500">Message / Requirements</label>
-                  <textarea rows={4} className="w-full bg-gray-50 border-b-2 border-gray-200 px-4 py-3 focus:outline-none focus:border-[#020C1B] transition-colors resize-none" placeholder="Tell us about your cargo volume, origin, and destination..."></textarea>
+                  <textarea name="message" rows={4} className="w-full bg-gray-50 border-b-2 border-gray-200 px-4 py-3 focus:outline-none focus:border-[#020C1B] transition-colors resize-none" placeholder="Tell us about your cargo volume, origin, and destination..."></textarea>
                 </div>
 
-                <button type="submit" className="w-full bg-[#020C1B] text-white font-bold tracking-[0.2em] uppercase py-5 hover:bg-[#0A192F] transition-colors mt-4 rounded-sm cursor-pointer">
-                  Submit Request
+                <button type="submit" disabled={isSubmitting} className="w-full bg-[#020C1B] text-white font-bold tracking-[0.2em] uppercase py-5 hover:bg-[#0A192F] transition-colors mt-4 rounded-sm cursor-pointer disabled:opacity-50 flex items-center justify-center gap-3">
+                  {isSubmitting ? (
+                    <>
+                      <svg className="animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
+                        <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                      </svg>
+                      Submitting...
+                    </>
+                  ) : (
+                    'Submit Request'
+                  )}
                 </button>
+                {submitStatus === 'error' && (
+                  <p className="text-red-600 font-bold mt-4 text-center">There was an error submitting your request. Please try again.</p>
+                )}
               </form>
+              )}
             </div>
           </motion.div>
 
