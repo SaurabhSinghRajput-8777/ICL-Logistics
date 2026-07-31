@@ -83,7 +83,8 @@ export default function ContactPage() {
             className="order-2 lg:col-start-2 lg:row-start-1 lg:row-span-2 flex flex-col justify-end"
           >
             <div className="bg-white p-8 md:p-12 shadow-2xl rounded-sm">
-              <h2 className="text-3xl font-black tracking-tighter uppercase text-[#020C1B] mb-8">Request Pricing</h2>
+              <h2 className="text-3xl font-black tracking-tighter uppercase text-[#020C1B] mb-2">Request Pricing</h2>
+              <p className="text-sm font-bold tracking-[0.2em] uppercase text-gray-500 mb-8">Or call us: 7838590862</p>
               
               <form className="space-y-6">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -173,6 +174,21 @@ export default function ContactPage() {
                 </div>
                 <div className="space-y-1 text-base font-bold">
                   <p>T: 011-22756640</p>
+                  <p className="text-[#0A192F]">E: info@icl-india.com</p>
+                </div>
+              </div>
+
+              {/* Dadri Office */}
+              <div>
+                <h3 className="text-xs font-bold tracking-[0.2em] uppercase text-gray-500 mb-4">Regional Hub</h3>
+                <h2 className="text-2xl font-black tracking-tight uppercase mb-4">Dadri Office</h2>
+                <div className="text-base font-medium leading-relaxed opacity-80 mb-6">
+                  <p>INFO CAPITAL & LOGISTICS CO</p>
+                  <p>A110 C SIDE VIP COLONY</p>
+                  <p>NEAR TILAPTA CHOCK DADRI 201306</p>
+                </div>
+                <div className="space-y-1 text-base font-bold">
+                  <p>Mob: 7838590862</p>
                   <p className="text-[#0A192F]">E: info@icl-india.com</p>
                 </div>
               </div>

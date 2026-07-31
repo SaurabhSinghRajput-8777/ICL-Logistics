@@ -6,7 +6,7 @@ export function Footer() {
     <footer className="w-full bg-gradient-to-br from-[#0A192F] to-[#020C1B] text-[#EAEAEA] pt-16 md:pt-32 pb-12 px-8 md:px-16 flex flex-col justify-between min-h-[70vh]">
       
       {/* 4-Column Content Layout */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 mb-32">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 mb-8">
         
         {/* Column 1: About Us */}
         <div className="flex flex-col">
@@ -73,6 +73,15 @@ export function Footer() {
             <div className="space-y-1">
               <p><span className="text-white font-bold">Tel:</span> 011-22756640</p>
               <p><span className="text-white font-bold">Email:</span> <a href="mailto:info@icl-india.com" className="hover:text-white transition-colors">info@icl-india.com</a></p>
+            </div>
+            <div className="mt-2">
+              <p className="font-bold text-white mb-2 italic">Regional Office – Dadri</p>
+              <p>INFO CAPITAL & LOGISTICS CO</p>
+              <p>A110 C SIDE VIP COLONY</p>
+              <p>NEAR TILAPTA CHOCK DADRI 201306</p>
+            </div>
+            <div className="space-y-1">
+              <p><span className="text-white font-bold">Mob:</span> 7838590862</p>
             </div>
           </div>
         </div>

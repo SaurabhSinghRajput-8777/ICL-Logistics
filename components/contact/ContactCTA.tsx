@@ -27,8 +27,11 @@ export function ContactCTA() {
           <div className="bg-background rounded-3xl p-8 md:p-12 shadow-2xl">
             <AnimatedSection animation="stagger" className="flex flex-col gap-6">
               <AnimatedItem>
-                <div className="text-2xl font-bold text-foreground mb-4">
+                <div className="text-2xl font-bold text-foreground mb-1">
                   Get a Free Quote
+                </div>
+                <div className="text-sm text-foreground/70 mb-4">
+                  Or call us directly: <span className="font-bold">7838590862</span>
                 </div>
               </AnimatedItem>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
